@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B0652">
+<title>Crazy Days — Kayn May Dar | McDonald’s Maroc</title>
+<meta name="description" content="Crazy Days : concerts, nouveautés Spicy Tabasco, Spin &amp; Win, Happy Meal Pokémon et une voiture à gagner.">
+<link rel="icon" type="image/svg+xml" href="assets/img/mcdonalds-badge.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="kmd" class="kmd is-day" style="width: 100%; overflow-x: clip; font-family: 'Barlow', system-ui, sans-serif; font-weight: 600; color: #FFFFFF; background: #1B0652">
+
+<audio id="kmd-audio" src="assets/audio/wach-kayn-maydar.mp3" loop="loop" preload="none"></audio>
+<div class="rain" aria-hidden="true"><i class="a"></i><i class="b"></i></div>
+
+<nav aria-label="Navigation et ambiance" style="position: sticky; top: 0; z-index: 60; background: rgba(27, 6, 82, .9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 3px solid #DB0007">
+<div style="max-width: 1400px; margin: 0 auto; padding: 8px clamp(12px, 3vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 22px">
+<a href="#top" aria-label="Crazy Days, retour en haut" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
+<img src="assets/img/crazy-days-kayn-may-dar.svg" alt="McDonald's" style="width: 100px; height: 100px; display: block">
+<!-- <span class="song" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 22px; text-transform: uppercase; color: #FFFFFF; transform: rotate(-3deg); display: inline-block">Crazy Days</span> -->
+</a>
+<div class="links" style="display: flex; align-items: center; gap: 22px">
+<a class="nav" href="#programme" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; padding: 12px 0">Programme</a>
+<a class="nav" href="#spicy" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; padding: 12px 0">Spicy</a>
+<a class="nav" href="#app" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; padding: 12px 0">L'app</a>
+<a class="nav" href="#siyara" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; padding: 12px 0">La voiture</a>
+<a class="nav" href="#famille" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; padding: 12px 0">Pokémon</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px">
+<div role="group" aria-label="Ambiance jour ou nuit" style="display: flex; border: 2px solid #FFFFFF">
+
+<button data-mode="auto" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; border: 0; padding: 0 13px; min-height: 44px; cursor: pointer">Auto</button>
+
+<button data-mode="day" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; border: 0; padding: 0 13px; min-height: 44px; cursor: pointer">Jour</button>
+
+<button data-mode="night" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; border: 0; padding: 0 13px; min-height: 44px; cursor: pointer">Nuit</button>
+
+</div>
+<button type="button" data-act="rain" aria-pressed="false" style="display: inline-flex; align-items: center; gap: 8px; font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFFFFF; padding: 0 13px; min-height: 48px; cursor: pointer">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4.5 4.5 0 0 1 .6-9 5.5 5.5 0 0 1 10.6 1.6A3.8 3.8 0 0 1 17.5 15Z"></path><path d="M8.5 18.5l-1 3M12.5 18.5l-1 3M16.5 18.5l-1 3"></path></svg>
+Chta
+</button>
+<button type="button" data-act="music" aria-pressed="false" aria-label="Lancer ou couper la musique : Shayfeen, Wach Kayn Maydar" style="display: inline-flex; align-items: center; gap: 10px; font-family: 'Anton', sans-serif; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; background: #FFBC0D; color: #7A0004; padding: 0 14px; min-height: 48px; cursor: pointer">
+<span data-if="paused" style="display: contents"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8Z"></path></svg></span>
+<span data-if="playing" style="display: contents" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h5v16H5ZM14 4h5v16h-5Z"></path></svg></span>
+<span class="song">Shayfeen</span>
+<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+</div>
+</div>
+</nav>
+
+<header id="top" class="hs "  style="position: relative; overflow: hidden; background: #6A26ED">
+<div class="sky sky-day"></div>
+<div class="sky sky-night"></div>
+<div class="sky sky-rain"></div>
+<div class="hs-tint " data-sl="1" style="background: radial-gradient(ellipse 110% 105% at 74% 112%, #FFC56E 0%, #FF7A1A 12%, #E42E08 25%, #AB1069 42%, #5A1ED0 62%, #1B0652 86%, #0D0330 100%)"></div>
+<div class="hs-tint " data-sl="2" style="background: radial-gradient(ellipse 110% 105% at 74% 112%, #FFE9A8 0%, #FFBC0D 14%, #F68D0C 28%, #E42E08 42%, #DB0007 58%, #9E0005 80%, #5C0003 100%)"></div>
+<div class="hs-tint " data-sl="3" style="background: radial-gradient(ellipse 110% 105% at 74% 112%, #FFF6DC 0%, #FEC327 16%, #F68D0C 30%, #E42E08 44%, #C0093E 58%, #8C1AA6 76%, #3A0F9E 100%)"></div>
+<div class="hs-tint " data-sl="4" style="background: radial-gradient(ellipse 120% 100% at 72% 108%, #FFE9A8 0%, #FEC327 13%, #F68D0C 25%, #E42E08 37%, #D7010F 47%, #AB1069 60%, #6A26ED 80%, #2A0A7A 100%)"></div>
+<div class="hs-tint " data-sl="5" style="background: radial-gradient(ellipse 110% 105% at 74% 112%, #FFF6DC 0%, #FFD92E 14%, #FFBC0D 24%, #E42E08 40%, #AB1069 56%, #4A16C4 76%, #1B0652 100%)"></div>
+<div class="hs-tint " data-sl="6" style="background: linear-gradient(200deg, #120A33 0%, #2A1A66 26%, #5A1E7A 48%, #A3154A 68%, #D7010F 86%, #F0661A 100%)"></div>
+
+<svg class="doodles" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g class="twinkle" style="transform-origin: 210px 190px"><path d="M210 150 L218 182 L250 190 L218 198 L210 230 L202 198 L170 190 L202 182 Z"></path></g>
+<g class="twinkle2" style="transform-origin: 1240px 160px"><path d="M1240 128 L1246 154 L1272 160 L1246 166 L1240 192 L1234 166 L1208 160 L1234 154 Z"></path></g>
+<g opacity=".5"><path d="M120 420 q30 -40 60 0 t60 0 t60 0"></path><path d="M1130 330 l34 -22 l-8 30 l38 -14"></path><path d="M1320 470 a26 26 0 1 1 -8 -18 a14 14 0 1 0 4 10"></path><path d="M90 640 l40 -12 l-14 34 l44 -10 l-18 36"></path></g>
+</svg>
+<svg class="stars" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none" fill="#FFFFFF">
+<circle class="twinkle" cx="96" cy="120" r="2.6"></circle><circle class="twinkle2" cx="260" cy="64" r="2"></circle><circle class="twinkle" cx="420" cy="200" r="1.8"></circle><circle class="twinkle2" cx="560" cy="90" r="2.4"></circle><circle class="twinkle" cx="700" cy="150" r="1.6"></circle><circle class="twinkle2" cx="860" cy="70" r="2.2"></circle><circle class="twinkle" cx="1010" cy="190" r="2"></circle><circle class="twinkle2" cx="1150" cy="100" r="2.6"></circle><circle class="twinkle" cx="1300" cy="230" r="1.8"></circle><circle class="twinkle2" cx="1390" cy="80" r="2.2"></circle><circle class="twinkle" cx="180" cy="300" r="1.6"></circle><circle class="twinkle2" cx="1240" cy="340" r="1.8"></circle><circle class="twinkle" cx="640" cy="40" r="2"></circle><circle class="twinkle2" cx="340" cy="140" r="1.4"></circle>
+</svg>
+<svg class="lights" aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: 150px; pointer-events: none">
+<path d="M-10 18 Q240 130 480 40 T960 44 T1450 22" fill="none" stroke="#1A0530" stroke-width="3"></path>
+<g fill="#FFD66B" style="filter: drop-shadow(0 0 10px #FFBC0D)"><circle class="bulb" cx="60" cy="52" r="9"></circle><circle class="bulb" cx="150" cy="80" r="9"></circle><circle class="bulb" cx="245" cy="89" r="9"></circle><circle class="bulb" cx="340" cy="76" r="9"></circle><circle class="bulb" cx="430" cy="52" r="9"></circle><circle class="bulb" cx="530" cy="34" r="9"></circle><circle class="bulb" cx="630" cy="40" r="9"></circle><circle class="bulb" cx="725" cy="60" r="9"></circle><circle class="bulb" cx="815" cy="66" r="9"></circle><circle class="bulb" cx="905" cy="54" r="9"></circle><circle class="bulb" cx="1000" cy="38" r="9"></circle><circle class="bulb" cx="1100" cy="30" r="9"></circle><circle class="bulb" cx="1200" cy="28" r="9"></circle><circle class="bulb" cx="1300" cy="28" r="9"></circle><circle class="bulb" cx="1395" cy="26" r="9"></circle></g>
+</svg>
+<div class="flash"></div>
+
+<div class="hs-stage">
+
+<div class="sl on" data-sl="0">
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 14px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">Du 15 déc. au 20 janv.</p>
+<h1 style="margin: 0; width: 100%"><span class="lockup-in" style="display: block; width: min(100%, 500px)"><img class="lockup" src="assets/img/crazy-days-kayn-may-dar.svg" alt="Crazy Days — Kayn May Dar" width="1629" height="1222" style="width: 100%; height: auto; display: block; filter: drop-shadow(0 18px 30px rgba(26, 5, 48, .45))"></span></h1>
+<div class="a5" style="display: flex; flex-wrap: wrap; gap: 14px 16px; margin-top: 18px; justify-content: inherit">
+<a class="btn" href="#programme" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #DB0007; color: #FFFFFF; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Voir le programme</a>
+<a class="btn" href="#siyara" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Gagner la voiture</a>
+</div>
+<span data-if="rain" style="display: contents" hidden><a class="btn" href="#delivery" style="margin-top: 16px; display: inline-block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(16px, 1.5vw, 20px); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 10px 16px; box-shadow: 6px 6px 0 #1A0530">Chta kat-tih ? McDo yji 3ndek · Code promo f'delivery →</a></span>
+</div>
+<div class="fan hs-crew">
+<img src="assets/img/cast-garcon.webp" alt="Jeune homme en bonnet qui croque dans un burger" style="width: 56%; left: -9%; bottom: 34%; z-index: 1">
+<img src="assets/img/cast-mcflurry.webp" alt="Jeune homme en maillot rouge et vert qui déguste un McFlurry" style="width: 56%; right: -9%; bottom: 33%; z-index: 1">
+<img src="assets/img/cast-hijab.webp" alt="Jeune femme en hijab et teddy qui mange une frite, regard caméra" style="width: 62%; left: -16%; bottom: 0; z-index: 2">
+<img src="assets/img/cast-fille.webp" alt="Jeune femme aux cheveux bouclés, doudoune crème, un burger à la main" style="width: 62%; right: -16%; bottom: 0; z-index: 2">
+<img src="assets/img/cast-duo.webp" alt="Deux amies dos à dos qui partagent un cornet de frites" style="width: 76%; left: 12%; bottom: 0; z-index: 3">
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="1">
+<div class="ghost" aria-hidden="true"><span>Live music ✦</span><span>Live music ✦</span><span>Live music ✦</span><span>Live music ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">Fel restau · Live music</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Fel restau,</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">kayn l'ambiance.</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Gnawa, chaâbi, DJ sets, live bands : chaque week-end, une soirée dans un restaurant différent.</p>
+<a class="btn a5" href="#programme" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Voir le programme</a>
+</div>
+<div class="fan">
+<div class="pc pl" style="left: -4%; top: 13%; width: 50%; transform: rotate(-10deg)"><img src="assets/img/affiche-dj.webp" alt="Affiche Live Music : DJ en veste argentée, bras levé, confettis"></div>
+<div class="pc pr" style="right: -4%; top: 13%; width: 50%; transform: rotate(10deg)"><img src="assets/img/affiche-chaabi.webp" alt="Affiche Live Music : soirée chaâbi, darbouka et danse en caftan"></div>
+<div class="pc pm" style="left: 19%; top: 0; width: 62%; transform: rotate(2deg)"><img src="assets/img/affiche-gnawa.webp" alt="Affiche Live Music : musiciens gnawa au guembri et aux qraqeb"></div>
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="2">
+<div class="ghost" aria-hidden="true"><span>Spicy Tabasco ✦</span><span>Spicy Tabasco ✦</span><span>Spicy Tabasco ✦</span><span>Spicy Tabasco ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">Nouveau · F'spicy</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">L'7rara</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">jat m3a Tabasco.</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Quatre nouveautés qui réchauffent l'hiver, du burger au dessert.</p>
+<a class="btn a5" href="#spicy" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Découvrir la gamme</a>
+</div>
+<div class="fan">
+<div class="pc pm" style="left: 13%; top: 0; width: 74%; transform: rotate(3deg)"><img src="assets/img/affiche-spicy.webp" alt="Affiche F'spicy : Royal Cheese Tabasco, Double Cheese Tabasco, McFizz Tabasco et Sundae Tabasco"></div>
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="3">
+<div class="ghost" aria-hidden="true"><span>Spin &amp; Win ✦</span><span>Spin &amp; Win ✦</span><span>Spin &amp; Win ✦</span><span>Spin &amp; Win ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">F l'app · Spin &amp; Win</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Dawwer</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">w rbe7.</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">À chaque commande dans l'app McDonald's, tu fais tourner la roue. Des cadeaux tout l'hiver.</p>
+<a class="btn a5" href="#app" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Faire tourner la roue</a>
+</div>
+<div class="fan">
+<div class="pc pm" style="left: 13%; top: 0; width: 74%; transform: rotate(3deg)"><img src="assets/img/affiche-ponytail.webp" alt="Affiche F l'app : jeune femme qui tend son téléphone avec la roue Spin and Win"></div>
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="4">
+<div class="ghost" aria-hidden="true"><span>Siyara lil fawz ✦</span><span>Siyara lil fawz ✦</span><span>Siyara lil fawz ✦</span><span>Siyara lil fawz ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">Le grand gain Crazy Days</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Siyara</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">lil fawz</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Un Jetour T2 à gagner cet hiver. Chaque commande dans l'app te rapproche du volant.</p>
+<a class="btn a5" href="#siyara" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Je tente ma chance</a>
+</div>
+<div class="fan" style="aspect-ratio: 1 / .78">
+<div aria-hidden="true" style="position: absolute; left: 14%; top: 0; width: 72%; aspect-ratio: 1 / 1; border-radius: 50%; background: radial-gradient(circle, #FFF6DC 0%, #FFD66B 34%, rgba(255, 188, 13, 0) 70%)"></div>
+<img class="hs-car" src="assets/img/jetour-t2.webp" alt="Le Jetour T2 noir à gagner, vu de trois quarts avant" style="position: absolute; left: -12%; bottom: 12%; width: 124%; height: auto; display: block; filter: drop-shadow(0 26px 22px rgba(26, 5, 48, .55))">
+<div class="roadline" aria-hidden="true" style="position: absolute; left: -20%; right: -20%; bottom: 6%; height: 7px"></div>
+<p class="hs-badge" style="position: absolute; right: -2%; top: 2%; margin: 0; width: clamp(104px, 10vw, 136px); aspect-ratio: 1 / 1; border-radius: 50%; background: #DB0007; color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: 1; transform: rotate(10deg); box-shadow: 6px 6px 0 #1A0530"><span style="font-size: clamp(15px, 1.4vw, 19px); color: #FFBC0D">Jetour T2</span><span style="font-size: clamp(22px, 2.2vw, 30px); margin-top: 4px">À gagner</span></p>
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="5">
+<div class="ghost" aria-hidden="true"><span>Cards &amp; figurine ✦</span><span>Cards &amp; figurine ✦</span><span>Cards &amp; figurine ✦</span><span>Cards &amp; figurine ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">En famille · Happy Meal</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Pokémon</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">f'dar McDo.</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Chaque Happy Meal arrive avec ses cartes Pokémon à collectionner et sa figurine.</p>
+<a class="btn a5" href="#famille" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Voir le Happy Meal</a>
+</div>
+<div class="fan">
+<div class="pc pl" style="left: -4%; top: 13%; width: 50%; transform: rotate(-10deg)"><img src="assets/img/affiche-famconcert.webp" alt="Affiche En famille : une mère et ses deux enfants en fête"></div>
+<div class="pc pr" style="right: -4%; top: 13%; width: 50%; transform: rotate(10deg)"><img src="assets/img/affiche-grandmere.webp" alt="Affiche En famille : grand-mère, père et enfants avec leurs cartes"></div>
+<div class="pc pm" style="left: 19%; top: 0; width: 62%; transform: rotate(2deg)"><img src="assets/img/affiche-famille.webp" alt="Affiche En famille : un père et ses deux enfants avec cartes et figurine"></div>
+</div>
+</div>
+</div>
+
+<div class="sl " data-sl="6">
+<div class="ghost" aria-hidden="true"><span>Promo codes ✦</span><span>Promo codes ✦</span><span>Promo codes ✦</span><span>Promo codes ✦</span></div>
+<div class="sl-in">
+<div class="sl-txt">
+<p class="a1" style="margin: 0 0 16px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">F'delivery · Promo codes</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; font-size: clamp(62px, 8.2vw, 128px); color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Chta bra ?</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">McDo yji 3ndek.</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Quand il pleut, la fête vient jusqu'à toi. Un nouveau code promo chaque semaine sur McDelivery.</p>
+<a class="btn a5" href="#delivery" style="margin-top: 22px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Voir le code promo</a>
+</div>
+<div class="fan">
+<div class="pc pr" style="right: 0; top: 9%; width: 56%; transform: rotate(8deg)"><img src="assets/img/affiche-scooter.webp" alt="Affiche F'delivery : jeune homme assis sur un scooter qui tend un sac McDonald's"></div>
+<div class="pc pm" style="left: 2%; top: 0; width: 66%; transform: rotate(-4deg)"><img src="assets/img/affiche-rooftop.webp" alt="Affiche F'delivery : un groupe d'amis sur un toit de Casablanca"></div>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="hs-nav">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 56px); display: flex; align-items: flex-end; gap: 12px">
+<button class="hs-arrow" type="button" aria-label="Activité précédente" data-act="hs-prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div class="hs-tabs">
+<button class="hs-tab on" type="button" data-go="0"  aria-label="Activité 1 sur 7 : Crazy Days"><span class="lb">Crazy Days</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="1"  aria-label="Activité 2 sur 7 : Fel restau"><span class="lb">Fel restau</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="2"  aria-label="Activité 3 sur 7 : F'spicy"><span class="lb">F'spicy</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="3"  aria-label="Activité 4 sur 7 : F l'app"><span class="lb">F l'app</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="4"  aria-label="Activité 5 sur 7 : Siyara"><span class="lb">Siyara</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="5"  aria-label="Activité 6 sur 7 : En famille"><span class="lb">En famille</span><span class="bar"><i></i></span></button>
+<button class="hs-tab " type="button" data-go="6"  aria-label="Activité 7 sur 7 : F'delivery"><span class="lb">F'delivery</span><span class="bar"><i></i></span></button>
+</div>
+<button class="hs-arrow" type="button" aria-label="Activité suivante" data-act="hs-next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+</div>
+
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(40px, 6vw, 90px); display: block; z-index: 4"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+</header>
+
+
+
+<div aria-hidden="true" style="background: #DB0007; overflow: hidden; padding: 6px 0 16px">
+<div class="track" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 3vw, 40px); text-transform: uppercase; color: #FFFFFF; white-space: nowrap">
+<span style="padding-right: 34px">Crazy Days · Kayn May Dar <span style="color: #FFBC0D">✦</span> Live music <span style="color: #FFBC0D">✦</span> Spicy Tabasco <span style="color: #FFBC0D">✦</span> Spin &amp; Win <span style="color: #FFBC0D">✦</span> Siyara lil fawz <span style="color: #FFBC0D">✦</span> Cards &amp; figurine <span style="color: #FFBC0D">✦</span> Promo codes <span style="color: #FFBC0D">✦</span></span>
+<span style="padding-right: 34px">Crazy Days · Kayn May Dar <span style="color: #FFBC0D">✦</span> Live music <span style="color: #FFBC0D">✦</span> Spicy Tabasco <span style="color: #FFBC0D">✦</span> Spin &amp; Win <span style="color: #FFBC0D">✦</span> Siyara lil fawz <span style="color: #FFBC0D">✦</span> Cards &amp; figurine <span style="color: #FFBC0D">✦</span> Promo codes <span style="color: #FFBC0D">✦</span></span>
+</div>
+</div>
+
+<section id="programme" style="position: relative; background: linear-gradient(180deg, #1B0652 0%, #3A0F9E 50%, #6A26ED 100%); padding: clamp(64px, 8vw, 110px) 0 clamp(80px, 9vw, 130px)">
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: scaleY(-1)"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px)">
+
+<div class="reveal" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 60px">
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(52px, 8vw, 120px); line-height: .94; text-transform: uppercase">Fel restau,<br><span style="color: #FFBC0D">kayn l'ambiance.</span></h2>
+<p style="margin: 0 0 10px; max-width: 420px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">Gnawa, chaâbi, DJ sets, live bands : chaque week-end, une soirée dans un restaurant différent. Entrée libre. Jib s7abek.</p>
+</div>
+
+<div style="display: flex; gap: clamp(12px, 1.8vw, 24px); margin-top: clamp(34px, 4vw, 56px); overflow-x: auto; padding: 18px 6px 26px; scroll-snap-type: x proximity">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-gnawa.webp" alt="Affiche Live Music : musiciens gnawa au guembri et aux qraqeb, foule qui danse dans le restaurant" style="flex: 1 0 220px; min-width: 0; max-width: 300px; width: 24%; height: auto; display: block; transform: rotate(-2.5deg); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); scroll-snap-align: center">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-dj.webp" alt="Affiche Live Music : DJ en veste argentée, bras levé, confettis" style="flex: 1 0 220px; min-width: 0; max-width: 300px; width: 24%; height: auto; display: block; transform: rotate(1.8deg) translateY(14px); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); scroll-snap-align: center">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-chaabi.webp" alt="Affiche Live Music : soirée chaâbi, darbouka et danse en caftan" style="flex: 1 0 220px; min-width: 0; max-width: 300px; width: 24%; height: auto; display: block; transform: rotate(-1.4deg); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); scroll-snap-align: center">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-liveband.webp" alt="Affiche Live Music : chanteur et guitariste sur scène dans le restaurant" style="flex: 1 0 220px; min-width: 0; max-width: 300px; width: 24%; height: auto; display: block; transform: rotate(2.6deg) translateY(10px); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); scroll-snap-align: center">
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 30px; margin-top: clamp(30px, 4vw, 54px); padding-bottom: 14px; border-bottom: 4px solid #FFBC0D">
+<h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 46px); text-transform: uppercase">Les dates</h3>
+<div role="group" aria-label="Filtrer les dates" style="display: flex; flex-wrap: wrap; gap: 8px">
+
+<button data-filter="all" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">Tout</button>
+
+<button data-filter="live" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">Live music</button>
+
+<button data-filter="dj" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">DJ sets</button>
+
+<button data-filter="famille" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">En famille</button>
+
+</div>
+</div>
+
+<ul style="list-style: none; margin: 0; padding: 0">
+
+<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Ven 18 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Gnawa Fusion Night</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Corniche · Casablanca</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
+</li>
+
+<li class="row" data-type="dj" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 19 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">DJ set fel restau</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Agdal · Rabat</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">21h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">DJ set</p>
+</li>
+
+<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 26 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Soirée Chaâbi</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Guéliz · Marrakech</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
+</li>
+
+<li class="row" data-type="dj" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Jeu 31 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Rass l3am fel restau</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Maârif · Casablanca</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">22h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">DJ set</p>
+</li>
+
+<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 9 <span style="font-size: .5em; color: #FFFFFF">janv.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Live band</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Malabata · Tanger</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
+</li>
+
+<li class="row" data-type="famille" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
+<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 16 <span style="font-size: .5em; color: #FFFFFF">janv.</span></p>
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Après-midi Happy Meal Pokémon</p>
+<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Marina · Agadir</p>
+</div>
+<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">15h</p>
+<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">En famille</p>
+</li>
+
+</ul>
+<p style="margin: 22px 0 0; font-size: 16px; font-weight: 600; color: #E9DEFF">Entrée libre dans la limite des places. Nouvelles dates chaque semaine dans l'app.</p>
+</div>
+</section>
+
+<section id="spicy" style="position: relative; overflow: hidden; background: linear-gradient(180deg, #6A26ED 0%, #8C1AA6 24%, #C0093E 48%, #DB0007 72%, #DB0007 100%); padding: clamp(50px, 7vw, 100px) 0 clamp(90px, 10vw, 140px)">
+<svg aria-hidden="true" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".45">
+<path d="M1280 120 q-24 -40 6 -70 q4 34 30 44 q-6 -30 16 -48 q26 50 -8 86"></path><path d="M120 560 l8 26 l26 6 l-26 8 l-8 26 l-8 -26 l-26 -8 l26 -6 Z"></path>
+</svg>
+<div class="embers" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none"><i style="left: 58.6%; width: 8px; height: 8px; animation-delay: -2.38s; animation-duration: 6.09s"></i><i style="left: 72.2%; width: 10px; height: 10px; animation-delay: -3.90s; animation-duration: 6.68s"></i><i style="left: 81.0%; width: 8px; height: 8px; animation-delay: -0.38s; animation-duration: 4.62s"></i><i style="left: 85.6%; width: 8px; height: 8px; animation-delay: -3.60s; animation-duration: 7.22s"></i><i style="left: 33.0%; width: 10px; height: 10px; animation-delay: -3.55s; animation-duration: 5.18s"></i><i style="left: 24.2%; width: 10px; height: 10px; animation-delay: -1.76s; animation-duration: 4.52s"></i><i style="left: 10.1%; width: 6px; height: 6px; animation-delay: -3.93s; animation-duration: 5.92s"></i><i style="left: 54.4%; width: 6px; height: 6px; animation-delay: -5.59s; animation-duration: 4.79s"></i><i style="left: 26.1%; width: 10px; height: 10px; animation-delay: -4.55s; animation-duration: 6.30s"></i><i style="left: 4.8%; width: 8px; height: 8px; animation-delay: -3.38s; animation-duration: 4.88s"></i><i style="left: 12.2%; width: 12px; height: 12px; animation-delay: -1.75s; animation-duration: 4.73s"></i><i style="left: 3.6%; width: 10px; height: 10px; animation-delay: -4.11s; animation-duration: 5.25s"></i><i style="left: 90.1%; width: 6px; height: 6px; animation-delay: -0.31s; animation-duration: 5.81s"></i><i style="left: 69.3%; width: 5px; height: 5px; animation-delay: -2.52s; animation-duration: 6.48s"></i><i style="left: 20.9%; width: 8px; height: 8px; animation-delay: -4.05s; animation-duration: 5.68s"></i><i style="left: 31.6%; width: 8px; height: 8px; animation-delay: -0.09s; animation-duration: 5.94s"></i><i style="left: 89.7%; width: 6px; height: 6px; animation-delay: -0.81s; animation-duration: 6.97s"></i><i style="left: 3.0%; width: 5px; height: 5px; animation-delay: -2.79s; animation-duration: 6.20s"></i><i style="left: 66.8%; width: 10px; height: 10px; animation-delay: -1.13s; animation-duration: 6.28s"></i><i style="left: 95.6%; width: 12px; height: 12px; animation-delay: -4.62s; animation-duration: 5.97s"></i><i style="left: 38.5%; width: 12px; height: 12px; animation-delay: -2.37s; animation-duration: 7.97s"></i><i style="left: 2.0%; width: 5px; height: 5px; animation-delay: -5.19s; animation-duration: 7.91s"></i></div>
+<svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMax slice" style="position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(70px, 9vw, 130px); pointer-events: none; opacity: .92"><path class="flame" fill="#FF7A1A" d="M-20 160 C-15 83 24 76 18 20 C56 59 80 104 86 160 Z"></path><path class="flame" fill="#FF7A1A" d="M33 160 C38 89 72 83 67 32 C100 68 122 109 127 160 Z"></path><path class="flame" fill="#FF7A1A" d="M76 160 C80 108 109 103 105 65 C133 91 151 122 155 160 Z"></path><path class="flame" fill="#FF7A1A" d="M127 160 C131 114 165 110 159 76 C191 100 212 127 217 160 Z"></path><path class="flame" fill="#FF7A1A" d="M169 160 C173 99 204 93 199 49 C228 80 247 116 251 160 Z"></path><path class="flame" fill="#FFD66B" d="M218 160 C223 107 257 102 252 64 C285 91 306 121 311 160 Z"></path><path class="flame" fill="#FFBC0D" d="M279 160 C283 110 312 105 307 69 C335 95 353 124 357 160 Z"></path><path class="flame" fill="#FFBC0D" d="M320 160 C325 100 356 95 351 51 C381 82 400 116 404 160 Z"></path><path class="flame" fill="#FFD66B" d="M361 160 C367 103 407 97 400 56 C439 85 464 118 469 160 Z"></path><path class="flame" fill="#FF7A1A" d="M434 160 C439 108 478 104 472 66 C510 93 535 123 540 160 Z"></path><path class="flame" fill="#FFD66B" d="M484 160 C489 116 527 112 521 80 C557 102 580 128 585 160 Z"></path><path class="flame" fill="#FF5A0A" d="M536 160 C542 101 586 95 579 52 C622 82 650 117 656 160 Z"></path><path class="flame" fill="#FFBC0D" d="M605 160 C612 84 658 77 651 22 C696 61 725 105 731 160 Z"></path><path class="flame" fill="#FF7A1A" d="M669 160 C674 89 713 83 706 32 C744 68 768 109 773 160 Z"></path><path class="flame" fill="#FF7A1A" d="M723 160 C729 118 776 114 768 84 C813 105 842 129 848 160 Z"></path><path class="flame" fill="#FF7A1A" d="M781 160 C786 116 821 112 816 80 C850 102 871 128 876 160 Z"></path><path class="flame" fill="#FFBC0D" d="M828 160 C833 102 867 97 861 54 C895 84 916 118 920 160 Z"></path><path class="flame" fill="#FF5A0A" d="M872 160 C876 107 905 102 900 64 C928 91 946 122 950 160 Z"></path><path class="flame" fill="#FFBC0D" d="M920 160 C926 101 967 96 960 53 C1000 83 1026 117 1031 160 Z"></path><path class="flame" fill="#FF5A0A" d="M987 160 C993 106 1039 101 1032 62 C1077 89 1106 121 1112 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1065 160 C1071 126 1119 123 1111 98 C1157 116 1186 135 1193 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1138 160 C1144 113 1186 109 1179 74 C1220 98 1246 126 1252 160 Z"></path><path class="flame" fill="#FFBC0D" d="M1191 160 C1196 95 1234 89 1228 41 C1265 74 1289 112 1294 160 Z"></path><path class="flame" fill="#FFD66B" d="M1258 160 C1264 112 1310 107 1303 72 C1348 97 1377 125 1383 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1342 160 C1348 109 1394 104 1386 67 C1430 93 1458 123 1464 160 Z"></path><path class="flame" fill="#FFD66B" d="M1424 160 C1429 100 1467 94 1461 50 C1499 81 1523 116 1528 160 Z"></path></svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 44px 64px">
+<div class="reveal" style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 18px; display: inline-block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; background: #FFBC0D; color: #B80006; padding: 4px 14px; transform: rotate(-3deg)">Nouveau · F'spicy</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(52px, 7.4vw, 108px); line-height: .94; text-transform: uppercase">L'7rara<br><span class="burn" style="color: #FFBC0D">jat m3a Tabasco.</span></h2>
+<p style="margin: 22px 0 0; max-width: 470px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">Quatre nouveautés qui réchauffent l'hiver, du burger au dessert. Fel restau, au McDrive ou en livraison.</p>
+<ul style="list-style: none; margin: 28px 0 0; padding: 0; max-width: 520px">
+<li style="display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 2px solid rgba(255, 255, 255, .45)"><span style="font-family: 'Anton', sans-serif; font-size: 22px; color: #FFBC0D">01</span><span style="font-family: 'Anton', sans-serif; font-size: clamp(24px, 2.4vw, 32px); text-transform: uppercase">Royal Cheese Tabasco</span></li>
+<li style="display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 2px solid rgba(255, 255, 255, .45)"><span style="font-family: 'Anton', sans-serif; font-size: 22px; color: #FFBC0D">02</span><span style="font-family: 'Anton', sans-serif; font-size: clamp(24px, 2.4vw, 32px); text-transform: uppercase">Double Cheese Tabasco</span></li>
+<li style="display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 2px solid rgba(255, 255, 255, .45)"><span style="font-family: 'Anton', sans-serif; font-size: 22px; color: #FFBC0D">03</span><span style="font-family: 'Anton', sans-serif; font-size: clamp(24px, 2.4vw, 32px); text-transform: uppercase">McFizz Tabasco</span></li>
+<li style="display: flex; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 2px solid rgba(255, 255, 255, .45)"><span style="font-family: 'Anton', sans-serif; font-size: 22px; color: #FFBC0D">04</span><span style="font-family: 'Anton', sans-serif; font-size: clamp(24px, 2.4vw, 32px); text-transform: uppercase">Sundae Tabasco</span></li>
+</ul>
+<a class="btn" href="#delivery" style="margin-top: 30px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 22px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFBC0D; color: #7A0004; padding: 16px 30px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Commander</a>
+</div>
+<div class="reveal hot" style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-spicy.webp" alt="Affiche F'spicy : Royal Cheese Tabasco, Double Cheese Tabasco, McFizz Tabasco et Sundae Tabasco" style="width: min(100%, 500px); height: auto; display: block; transform: rotate(3deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .55)">
+</div>
+</div>
+</section>
+
+<section id="app" class="app" style="position: relative; overflow: hidden; padding: clamp(80px, 9vw, 130px) 0 clamp(70px, 8vw, 110px)">
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: scaleY(-1)"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 44px 56px">
+
+<div class="reveal" style="flex: 0 1 440px; min-width: 0; display: flex; justify-content: center; margin: 0 auto">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-ponytail.webp" alt="Affiche F l'app : jeune femme qui tend son téléphone avec la roue Spin and Win" style="width: min(100%, 440px); height: auto; display: block; transform: rotate(-3deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .45)">
+</div>
+
+<div class="reveal" style="flex: 1 1 520px; min-width: 0">
+<p class="chip2" style="margin: 0 0 18px; display: inline-block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; padding: 4px 14px; transform: rotate(-3deg)">F l'app · Spin &amp; Win</p>
+<h2 class="ink" style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(52px, 7.4vw, 108px); line-height: .94; text-transform: uppercase">Dawwer<br><span class="head2">w rbe7.</span></h2>
+<p class="ink" style="margin: 20px 0 0; max-width: 520px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 800">À chaque commande dans l'app McDonald's, tu fais tourner la roue. Des cadeaux tout l'hiver, et tes tickets pour le tirage de la voiture.</p>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px 40px; margin-top: 34px">
+<div style="position: relative; width: min(100%, 400px); aspect-ratio: 1 / 1; flex: 0 0 auto">
+<div aria-hidden="true" style="position: absolute; left: 50%; top: -14px; transform: translateX(-50%); width: 0; height: 0; border-left: 18px solid transparent; border-right: 18px solid transparent; border-top: 34px solid #1A0530; z-index: 3"></div>
+<div class="wheel" role="img" aria-label="Roue Spin and Win à six lots" style="position: absolute; inset: 0; border-radius: 50%; border: 10px solid #1A0530; background: conic-gradient(#DB0007 0deg 60deg, #FFF6DC 60deg 120deg, #6A26ED 120deg 180deg, #DB0007 180deg 240deg, #FFF6DC 240deg 300deg, #6A26ED 300deg 360deg); box-shadow: 0 18px 40px rgba(26, 5, 48, .4); transform: rotate(0deg)" id="kmd-wheel">
+<div style="position: absolute; inset: 0; transform: rotate(30deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #FFFFFF">Ticket<br>siyara</span></div>
+<div style="position: absolute; inset: 0; transform: rotate(90deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #B80006">McFizz<br>Tabasco</span></div>
+<div style="position: absolute; inset: 0; transform: rotate(150deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #FFFFFF">Points<br>x2</span></div>
+<div style="position: absolute; inset: 0; transform: rotate(210deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #FFFFFF">Sundae<br>Tabasco</span></div>
+<div style="position: absolute; inset: 0; transform: rotate(270deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #B80006">Livraison<br>offerte</span></div>
+<div style="position: absolute; inset: 0; transform: rotate(330deg)"><span style="position: absolute; top: 9%; left: 50%; transform: translateX(-50%); font-family: 'Anton', sans-serif; font-size: 19px; line-height: 1.05; text-align: center; text-transform: uppercase; color: #FFFFFF">Rejoue</span></div>
+</div>
+<img aria-hidden="true" src="assets/img/mcdonalds-badge.svg" alt="" style="position: absolute; left: 50%; top: 50%; width: 22%; height: 22%; transform: translate(-50%, -50%); border-radius: 50%; border: 6px solid #1A0530; z-index: 2">
+</div>
+
+<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<button class="btn" type="button" data-act="spin" style="font-family: 'Anton', sans-serif; font-size: 26px; letter-spacing: .04em; text-transform: uppercase; border: 0; background: #DB0007; color: #FFFFFF; padding: 16px 34px; min-height: 48px; cursor: pointer; box-shadow: 6px 6px 0 #1A0530">Dawwer !</button>
+<p class="ink" aria-live="polite" style="margin: 0; min-height: 58px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 24px; line-height: 1.2; text-transform: uppercase" id="kmd-result">Fais tourner la roue pour découvrir ton lot.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a class="btn" href="#app" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 18px; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; background: #1A0530; color: #FFFFFF; padding: 13px 18px; display: inline-block">App Store</a>
+<a class="btn" href="#app" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 18px; letter-spacing: .05em; text-transform: uppercase; text-decoration: none; background: #1A0530; color: #FFFFFF; padding: 13px 18px; display: inline-block">Google Play</a>
+</div>
+<p class="ink" style="margin: 0; font-size: 14px; line-height: 1.45; font-weight: 700">Jeu soumis à règlement, disponible dans l'app.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="siyara" style="position: relative; background: radial-gradient(ellipse 120% 80% at 50% 112%, #FFE9A8 0%, #FEC327 14%, #F68D0C 26%, #E42E08 38%, #D7010F 48%, #AB1069 60%, #6A26ED 78%, #2A0A7A 100%); padding: clamp(80px, 9vw, 130px) 0 clamp(80px, 9vw, 130px)">
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: translateY(-99%); z-index: 1"><path fill="#2E0C86" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g class="twinkle" style="transform-origin: 170px 150px"><path d="M170 110 L178 142 L210 150 L178 158 L170 190 L162 158 L130 150 L162 142 Z"></path></g>
+<g class="twinkle2" style="transform-origin: 1270px 210px"><path d="M1270 178 L1276 204 L1302 210 L1276 216 L1270 242 L1264 216 L1238 210 L1264 204 Z"></path></g>
+</svg>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 14px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 28px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 6px 18px; transform: rotate(-3deg)">Le grand gain Crazy Days</p>
+<h2 class="reveal" style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(64px, 13vw, 200px); line-height: .92; text-transform: uppercase; transform: rotate(-4deg); text-shadow: 8px 8px 0 #DB0007">Siyara<br>lil fawz</h2>
+<p style="position: relative; z-index: 2; margin: clamp(44px, 5vw, 70px) 0 0; display: inline-block; max-width: 620px; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; font-weight: 800; color: #FFFFFF; background: #DB0007; padding: 12px 20px">Un Jetour T2 à gagner cet hiver. Chaque commande dans l'app te rapproche du volant.</p>
+
+<div style="position: relative; width: min(100%, 940px); margin-top: clamp(18px, 2.4vw, 34px)">
+<div aria-hidden="true" style="position: absolute; left: 4%; right: 4%; top: -6%; bottom: 4%; border-radius: 50%; background: radial-gradient(ellipse at 50% 62%, rgba(255, 246, 220, .95) 0%, rgba(255, 214, 107, .85) 26%, rgba(255, 122, 26, .5) 50%, rgba(255, 122, 26, 0) 72%); pointer-events: none"></div>
+<div class="car-drive" style="position: relative">
+<div class="car-bounce" style="position: relative">
+<img src="assets/img/jetour-t2.webp" alt="Le Jetour T2 noir à gagner, vu de trois quarts avant" style="position: relative; width: 100%; height: auto; display: block; z-index: 1">
+<div class="beam" aria-hidden="true" style="position: absolute; left: 70%; top: 44%; width: 16%; aspect-ratio: 1 / 1; border-radius: 50%; background: radial-gradient(circle, rgba(255, 255, 255, .95) 0%, rgba(255, 246, 220, .55) 30%, rgba(255, 246, 220, 0) 68%); transform: translate(-50%, -50%); pointer-events: none; z-index: 2"></div>
+</div>
+</div>
+<div class="roadline" aria-hidden="true" style="position: relative; height: 8px; margin: -1.5% 6% 0; opacity: .9"></div>
+</div>
+
+<ol style="list-style: none; margin: clamp(20px, 3vw, 36px) 0 0; padding: 0; width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; text-align: left">
+<li style="flex: 1 1 260px; max-width: 380px; background: #FFFFFF; color: #7A0004; padding: 22px 24px; box-shadow: 8px 8px 0 #1A0530; display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="font-family: 'Anton', sans-serif; font-size: 54px; line-height: .9; color: #DB0007">1</span><span><strong style="display: block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; text-transform: uppercase; line-height: 1.1; color: #1A0530">Commande f l'app</strong><span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.45; font-weight: 700">Sur place, au McDrive ou en livraison.</span></span></li>
+<li style="flex: 1 1 260px; max-width: 380px; background: #FFFFFF; color: #7A0004; padding: 22px 24px; box-shadow: 8px 8px 0 #1A0530; display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="font-family: 'Anton', sans-serif; font-size: 54px; line-height: .9; color: #DB0007">2</span><span><strong style="display: block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; text-transform: uppercase; line-height: 1.1; color: #1A0530">Dawwer la roue</strong><span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.45; font-weight: 700">Chaque Spin &amp; Win peut te donner un ticket.</span></span></li>
+<li style="flex: 1 1 260px; max-width: 380px; background: #FFFFFF; color: #7A0004; padding: 22px 24px; box-shadow: 8px 8px 0 #1A0530; display: flex; gap: 16px; align-items: flex-start"><span aria-hidden="true" style="font-family: 'Anton', sans-serif; font-size: 54px; line-height: .9; color: #DB0007">3</span><span><strong style="display: block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; text-transform: uppercase; line-height: 1.1; color: #1A0530">Tirage fin janvier</strong><span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.45; font-weight: 700">Le gagnant repart avec les clés.</span></span></li>
+</ol>
+<a class="btn" href="#app" style="margin-top: 34px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 24px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #DB0007; color: #FFFFFF; padding: 18px 36px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Je tente ma chance</a>
+</div>
+</section>
+
+<section id="famille" class="fam" style="position: relative; padding: clamp(70px, 8vw, 120px) 0 clamp(110px, 12vw, 170px)">
+<svg class="fam-div" aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: translateY(-99%)"><path d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 50px 70px">
+<div class="reveal" style="flex: 1 1 420px; min-width: 0; display: flex; justify-content: center">
+<div class="stack" style="position: relative; width: min(100%, 560px); aspect-ratio: 56 / 52">
+<div class="zapglow" aria-hidden="true" style="position: absolute; inset: -8% -6% 0 -6%; border-radius: 50%; background: radial-gradient(circle, rgba(255, 214, 26, .85) 0%, rgba(255, 188, 13, .45) 38%, rgba(255, 188, 13, 0) 68%); pointer-events: none"></div>
+<img class="poster fan-l" src="assets/img/affiche-famconcert.webp" alt="Affiche En famille : une mère et ses deux enfants en fête, boîtes Happy Meal Pokémon" style="position: absolute; left: 0; top: 6%; width: 52%; height: auto; display: block; transform: rotate(-7deg); box-shadow: 0 20px 50px rgba(26, 5, 48, .4)">
+<img class="poster fan-r" src="assets/img/affiche-famille.webp" alt="Affiche En famille : un père et ses deux enfants avec cartes et figurine, boîtes Happy Meal Pokémon" style="position: absolute; right: 0; top: 10%; width: 52%; height: auto; display: block; transform: rotate(7deg); box-shadow: 0 20px 50px rgba(26, 5, 48, .4)">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-grandmere.webp" alt="Affiche En famille : grand-mère, père et enfants avec leurs cartes, boîtes Happy Meal Pokémon" style="position: absolute; left: 22%; top: 0; width: 56%; height: auto; display: block; transform: rotate(-1.5deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .5); z-index: 2">
+<div class="holo" aria-hidden="true" style="position: absolute; left: 22%; top: 0; width: 56%; aspect-ratio: 4 / 5; transform: rotate(-1.5deg); pointer-events: none; z-index: 3"></div>
+<svg class="zap z1" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; left: -7%; top: 2%; width: 13%; height: auto; transform: rotate(-18deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
+<svg class="zap z2" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; right: -6%; top: -4%; width: 15%; height: auto; transform: rotate(22deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
+<svg class="zap z3" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; left: 4%; bottom: 0%; width: 10%; height: auto; transform: rotate(14deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
+<svg class="zap z4" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; right: 2%; bottom: 6%; width: 11%; height: auto; transform: rotate(-12deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
+</div>
+</div>
+<div class="reveal" style="flex: 1 1 420px; min-width: 0">
+<p class="chip2" style="margin: 0 0 18px; display: inline-block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; padding: 4px 14px; transform: rotate(-3deg)">En famille · Happy Meal</p>
+<h2 class="ink" style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(52px, 7.4vw, 108px); line-height: .94; text-transform: uppercase">Pokémon<br><span class="head2">f'dar McDo.</span></h2>
+<p class="ink" style="margin: 20px 0 0; max-width: 500px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 800">Cet hiver, chaque Happy Meal arrive avec ses cartes Pokémon à collectionner et sa figurine. Même la boîte joue le jeu.</p>
+<ul style="list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px">
+<li style="font-family: 'Anton', sans-serif; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; background: #DB0007; color: #FFFFFF; padding: 10px 16px">Cartes à collectionner</li>
+<li style="font-family: 'Anton', sans-serif; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; background: #DB0007; color: #FFFFFF; padding: 10px 16px">Figurine</li>
+<li style="font-family: 'Anton', sans-serif; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 10px 16px">Boîtes collector</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="delivery" style="position: relative; background: #DB0007; padding: clamp(70px, 8vw, 110px) 0 clamp(110px, 12vw, 170px)">
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: translateY(-99%)"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 50px 70px">
+<div class="reveal" style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 18px; display: inline-block; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; background: #FFBC0D; color: #B80006; padding: 4px 14px; transform: rotate(-3deg)">F'delivery · Promo codes</p>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(52px, 7.4vw, 108px); line-height: .94; text-transform: uppercase">Chta bra ?<br><span style="color: #FFBC0D">McDo yji 3ndek.</span></h2>
+<p style="margin: 20px 0 0; max-width: 480px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">Quand il pleut, la fête vient jusqu'à toi. Un nouveau code promo chaque semaine sur McDelivery.</p>
+<div class="promo" style="margin-top: 30px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: #FFBC0D; color: #7A0004; padding: 16px 22px; box-shadow: 8px 8px 0 #1A0530; transform: rotate(-2deg)">
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 19px; letter-spacing: .06em; text-transform: uppercase">Code de la semaine</span>
+<span style="font-family: 'Anton', sans-serif; font-size: clamp(30px, 3.4vw, 46px); line-height: 1; letter-spacing: .06em; color: #1A0530; border: 3px dashed #1A0530; padding: 8px 16px">KAYNMAYDAR</span>
+</div>
+</div>
+<div class="reveal" style="flex: 1 1 400px; min-width: 0; display: flex; justify-content: center">
+<div style="position: relative; width: min(100%, 540px); aspect-ratio: 54 / 50">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-rooftop.webp" alt="Affiche F'delivery : un groupe d'amis sur un toit de Casablanca, deux sacs McDonald's levés comme des trophées" style="position: absolute; right: 0; top: 0; width: 60%; height: auto; display: block; transform: rotate(6deg); box-shadow: 0 20px 50px rgba(26, 5, 48, .5)">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/affiche-scooter.webp" alt="Affiche F'delivery : jeune homme assis sur un scooter qui tend un sac McDonald's" style="position: absolute; left: 0; top: 8%; width: 60%; height: auto; display: block; transform: rotate(-5deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .55); z-index: 2">
+</div>
+</div>
+</div>
+</section>
+
+<footer style="position: relative; background: #1B0652; padding: clamp(70px, 8vw, 110px) 0 44px">
+<svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: translateY(-99%)"><path fill="#1B0652" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px">
+<img src="assets/img/crazy-days-kayn-may-dar.svg" alt="Crazy Days — Kayn May Dar" width="1629" height="1222" loading="lazy" style="width: min(86%, 420px); height: auto; display: block">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 18px; margin-top: 8px">
+<a class="btn" href="#app" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFBC0D; color: #7A0004; padding: 15px 26px; display: inline-block">Télécharger l'app</a>
+<a class="btn" href="#programme" style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border: 3px solid #FFFFFF; color: #FFFFFF; padding: 12px 26px; display: inline-block">Trouver mon restaurant</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 22px; margin-top: 18px; padding-top: 26px; border-top: 1px solid rgba(255, 255, 255, .22); width: 100%">
+<img src="assets/img/mcdonalds-badge.svg" alt="McDonald's" style="width: 44px; height: 44px; display: block">
+<p style="margin: 0; font-size: 14px; line-height: 1.5; font-weight: 600; color: #E9DEFF; max-width: 760px">© 2026 McDonald's Maroc. Musique : Shayfeen, « Wach Kayn Maydar » (prod. Yo Asel). [MENTIONS LÉGALES, RÈGLEMENT DU JEU, MENTIONS POKÉMON ET TABASCO]</p>
+</div>
+</div>
+</footer>
+
+</div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
