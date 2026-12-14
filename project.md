@@ -12,12 +12,14 @@ project.md          ← ce document : commencer par lui
 site/               ← la landing page, prête à ouvrir
   index.html          toute la page
   css/styles.css      polices, couleurs, ambiances jour/nuit/pluie, animations
-  js/main.js          slider, ambiance, pluie, musique, filtres, roue, API window.KMD
+  js/main.js          slider, ambiance, pluie, musique, programme par ville, roue, API window.KMD
+  data/dates.json     le programme par semaine (s1 à s7), généré depuis sources/dates/
   assets/img/         logo, casting, affiches, voiture, pluie
   assets/audio/       le morceau de Shayfeen
   assets/fonts/       Anton, Barlow, Barlow Condensed
   README.md           intégration dans l'app et réglages
   CLAUDE.md           consignes du projet et règles de marque (à lire même sans Claude)
+sources/dates/      ← planning des animations (xlsx) et planning_to_json.py qui produit site/data/dates.json
 sources/logo-kit/   ← kit logo livré par l'agence
   1_Logo_impression/  logo en PSD, EPS, PDF, SVG et PNG HD transparent
   2_Applications/     mises en situation (appli, borne, vitrine, sac, Happy Meal)
@@ -46,7 +48,7 @@ Vérifié le 11 décembre 2026 dans Chrome, en 1440 px et en 390 px, en ambiance
 - Toutes les sections s'affichent : slider du haut, programme, Spicy, Spin & Win, voiture, Happy Meal Pokémon, Delivery, pied de page.
 - Aucune erreur dans la console, aucune image cassée, pas de défilement horizontal sur mobile.
 - Slider : il avance seul toutes les 5,5 s, les onglets et les flèches marchent, il se met en pause au survol.
-- Filtres du programme : chacun affiche les bonnes lignes. Les jours de la semaine correspondent aux dates.
+- Programme (14 décembre 2026) : 280 animations sur 7 semaines générées depuis le planning xlsx dans `site/data/dates.json`. La page n'affiche que la semaine choisie par `data-semaine` sur `<section id="programme">` filtrée par ville (« Tout » par défaut), avec le nom de la ville sur chaque ligne. Testé avec les semaines 1, 5 et 7 : chaque ville affiche exactement ses animations de la semaine ; testé en 1440 px et 390 px, jour, nuit et pluie, sans erreur.
 - Roue : le lot annoncé est celui qui s'arrête sous la flèche, et un second clic pendant qu'elle tourne est ignoré.
 - Son : il démarre seul, se coupe et se relance avec le bouton.
 - Animations réduites (`prefers-reduced-motion`) : tout reste visible, la voiture est à sa place. Testé en appliquant les mêmes règles CSS dans la page, pas en changeant le réglage du système.
@@ -64,7 +66,7 @@ Corrigé le 11 décembre 2026, dans `css/styles.css` :
 - Les mises en page sont encore en attributs `style` dans `index.html` (export de maquette). Les ranger en classes petit à petit, au fil des retouches.
 
 **Contenu provisoire à remplacer avant mise en ligne**
-- Les six dates et restaurants du programme (`<li class="row">` dans `index.html`).
+- Le programme vient du planning xlsx (`sources/dates/`) : à régénérer à chaque nouvelle version du planning. Passer `data-semaine` à la semaine suivante dans `index.html` chaque semaine. Points à valider : les horaires (absents du planning), les dates de janvier (saisies en 2026 dans le planning, passées en 2027), l'orthographe des villes et sites.
 - Les dates de campagne, le code promo « KAYNMAYDAR », les lots de la roue, « Tirage fin janvier ».
 - Les liens « App Store », « Google Play », « Commander », « Trouver mon restaurant », qui pointent pour l'instant vers des ancres de la page.
 - Le lien profond vers le vrai Spin & Win (`spinUrl`), à demander à l'équipe app.

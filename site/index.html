@@ -228,7 +228,7 @@ Chta
 </div>
 </div>
 
-<section id="programme" style="position: relative; background: linear-gradient(180deg, #1B0652 0%, #3A0F9E 50%, #6A26ED 100%); padding: clamp(64px, 8vw, 110px) 0 clamp(80px, 9vw, 130px)">
+<section id="programme" data-semaine="7" style="position: relative; background: linear-gradient(180deg, #1B0652 0%, #3A0F9E 50%, #6A26ED 100%); padding: clamp(64px, 8vw, 110px) 0 clamp(80px, 9vw, 130px)">
 <svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: -1px; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: scaleY(-1)"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
 <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px)">
 
@@ -246,83 +246,20 @@ Chta
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 30px; margin-top: clamp(30px, 4vw, 54px); padding-bottom: 14px; border-bottom: 4px solid #FFBC0D">
 <h3 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 46px); text-transform: uppercase">Les dates</h3>
-<div role="group" aria-label="Filtrer les dates" style="display: flex; flex-wrap: wrap; gap: 8px">
-
-<button data-filter="all" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">Tout</button>
-
-<button data-filter="live" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">Live music</button>
-
-<button data-filter="dj" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">DJ sets</button>
-
-<button data-filter="famille" type="button" aria-pressed="false" style="font-family: 'Anton', sans-serif; font-size: 17px; letter-spacing: .05em; text-transform: uppercase; border: 2px solid #FFBC0D; padding: 0 16px; min-height: 46px; cursor: pointer">En famille</button>
-
+<div class="prog-filtres">
+<div class="prog-ville">
+<label for="kmd-ville">Ta ville</label>
+<select id="kmd-ville" data-ville-select disabled><option>Chargement…</option></select>
+</div>
 </div>
 </div>
 
-<ul style="list-style: none; margin: 0; padding: 0">
-
-<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Ven 18 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Gnawa Fusion Night</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Corniche · Casablanca</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
-</li>
-
-<li class="row" data-type="dj" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 19 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">DJ set fel restau</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Agdal · Rabat</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">21h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">DJ set</p>
-</li>
-
-<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 26 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Soirée Chaâbi</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Guéliz · Marrakech</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
-</li>
-
-<li class="row" data-type="dj" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Jeu 31 <span style="font-size: .5em; color: #FFFFFF">déc.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Rass l3am fel restau</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Maârif · Casablanca</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">22h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">DJ set</p>
-</li>
-
-<li class="row" data-type="live" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 9 <span style="font-size: .5em; color: #FFFFFF">janv.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Live band</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Malabata · Tanger</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">20h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">Live music</p>
-</li>
-
-<li class="row" data-type="famille" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; padding: 18px 12px; border-bottom: 1px solid rgba(255, 255, 255, .28)">
-<p style="margin: 0; flex: 0 0 210px; white-space: nowrap; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #FFBC0D">Sam 16 <span style="font-size: .5em; color: #FFFFFF">janv.</span></p>
-<div style="flex: 1 1 320px; min-width: 0">
-<p style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 38px); line-height: 1.05; text-transform: uppercase; color: #FFFFFF">Après-midi Happy Meal Pokémon</p>
-<p style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .05em; text-transform: uppercase; color: #E9DEFF">McDonald’s Marina · Agadir</p>
-</div>
-<p style="margin: 0; flex: 0 0 auto; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 26px; color: #FFFFFF">15h</p>
-<p style="margin: 0; flex: 0 0 132px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; text-align: right; color: #FFBC0D">En famille</p>
-</li>
-
-</ul>
-<p style="margin: 22px 0 0; font-size: 16px; font-weight: 600; color: #E9DEFF">Entrée libre dans la limite des places. Nouvelles dates chaque semaine dans l'app.</p>
+<!-- Semaine affichée : data-semaine sur <section id="programme"> (1 à 7 = S1 à S7 du planning).
+     Lignes générées par js/main.js à partir de data/dates.json (source : sources/dates/, voir planning_to_json.py) -->
+<ul class="prog-list" id="kmd-prog" aria-live="polite"></ul>
+<p class="prog-msg" data-prog-vide hidden>Pas de soirée dans cette ville cette semaine. Essaie une autre ville.</p>
+<p class="prog-msg" data-prog-msg hidden>Le programme n'a pas pu être chargé. Réessaie dans un instant.</p>
+<p style="margin: 22px 0 0; font-size: 16px; font-weight: 600; color: #E9DEFF">Entrée libre dans la limite des places. Nouvelles dates chaque semaine ! b9a connecté.</p>
 </div>
 </section>
 

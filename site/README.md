@@ -25,9 +25,9 @@ Tout est dans `assets/` (images, polices, son). Poids total : environ 6 Mo, dont
 </script>
 ```
 
-L'app hôte peut aussi piloter la page : `KMD.setRain(true)`, `KMD.setMode('auto' | 'day' | 'night')`, `KMD.toggleMusic()`, `KMD.goTo(3)` (écran du slider).
+L'app hôte peut aussi piloter la page : `KMD.setRain(true)`, `KMD.setMode('auto' | 'day' | 'night')`, `KMD.toggleMusic()`, `KMD.goTo(3)` (écran du slider), `KMD.setVille('marrakech')` (ville du programme).
 
-Autres réglages : `slideMs` (durée d'un écran du slider, 5500 par défaut) et `autoplayMusic: false` pour que le son ne démarre pas tout seul.
+Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `'rabat-sale'` ; `'all'` = « Tout » par défaut ; ids dans `data/dates.json`), `slideMs` (durée d'un écran du slider, 5500 par défaut) et `autoplayMusic: false` pour que le son ne démarre pas tout seul.
 
 ## Logo
 
@@ -36,7 +36,7 @@ Autres réglages : `slideMs` (durée d'un écran du slider, 5500 par défaut) et
 
 ## À remplacer avant mise en ligne
 
-- **Programme** : les six dates et restaurants sont des exemples (balises `<li class="row">` dans `index.html`).
+- **Programme** : la page n'affiche qu'une semaine, choisie dans `index.html` par `data-semaine="1"` sur `<section id="programme">` (1 à 7) : à changer chaque semaine. Données : `data/dates.json`, rangé par semaine (s1 à s7) et généré depuis le planning xlsx (`python3 sources/dates/planning_to_json.py`). Les dates de janvier sont saisies en 2026 dans le planning ; le script les passe en 2027 (seule année où elles tombent les jours indiqués) : à faire corriger dans le fichier source. Pas d'horaires dans le planning : la colonne heure a été retirée. Orthographe des villes et sites harmonisée (Mohammédia, Berkane, Laâyoune, Aïn Diab…) : à faire valider.
 - **Dates de la campagne**, **code promo « KAYNMAYDAR »**, **lots de la roue**, **« Tirage fin janvier »** : exemples.
 - **Voiture** : visuel du Jetour T2 fourni par l'agence (`assets/img/jetour-t2.webp`), à faire valider par la marque.
 - **Typographie** : Anton tient lieu de Speedee Condensed Bold ; remplacer les fichiers de `assets/fonts/` et la règle `@font-face`.

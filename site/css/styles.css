@@ -228,5 +228,30 @@ html{scroll-behavior:auto}
 .kmd button[data-mode][aria-pressed="true"]{background:#FFFFFF;color:#B80006}
 .kmd button[data-act="rain"]{background:transparent;color:#FFFFFF}
 .kmd button[data-act="rain"][aria-pressed="true"]{background:#FFFFFF;color:#B80006}
-.kmd button[data-filter]{background:transparent;color:#FFFFFF}
-.kmd button[data-filter][aria-pressed="true"]{background:#FFBC0D;color:#7A0004}
+
+/* programme : choix de la ville, lignes générées depuis data/dates.json */
+.kmd .prog-filtres{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px 24px}
+.kmd .prog-ville{display:flex;align-items:center;gap:12px}
+.kmd .prog-ville label{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#FFBC0D}
+.kmd .prog-ville select{-webkit-appearance:none;appearance:none;font-family:'Anton',sans-serif;font-size:17px;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFBC0D' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center/14px 10px;border:2px solid #FFBC0D;border-radius:0;padding:0 44px 0 16px;min-height:46px;min-width:220px;cursor:pointer}
+.kmd .prog-ville select:hover{background-color:rgba(255,188,13,.14)}
+.kmd .prog-ville select:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+.kmd .prog-ville option{background:#1B0652;color:#FFFFFF}
+.kmd .prog-list{list-style:none;margin:0;padding:0}
+/* tablette et ordinateur : grille date | animation | ville, la ville reste à droite sur la même ligne */
+.kmd .prog-list .row{display:grid;grid-template-columns:clamp(150px,18vw,210px) minmax(0,1fr) auto;align-items:center;gap:8px clamp(16px,3vw,30px);padding:18px 12px;border-bottom:1px solid rgba(255,255,255,.28)}
+.kmd .prog-date{margin:0;flex:0 0 210px;white-space:nowrap;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(34px,3.6vw,48px);line-height:1;text-transform:uppercase;color:#FFBC0D}
+.kmd .prog-date span{font-size:.5em;color:#FFFFFF}
+.kmd .prog-main{flex:1 1 320px;min-width:0}
+.kmd .prog-titre{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(26px,2.8vw,38px);line-height:1.05;text-transform:uppercase;color:#FFFFFF}
+.kmd .prog-lieu{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.05em;text-transform:uppercase;color:#E9DEFF}
+.kmd .prog-cite{margin:0;max-width:200px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:.08em;text-transform:uppercase;text-align:right;color:#FFBC0D}
+.kmd .prog-msg{margin:18px 0 0;font-size:18px;font-weight:700;color:#FFFFFF}
+@media (max-width:600px){
+.kmd .prog-filtres{justify-content:flex-start;width:100%}
+.kmd .prog-ville{width:100%}
+.kmd .prog-ville select{flex:1;min-width:0}
+.kmd .prog-list .row{display:flex;flex-wrap:wrap;gap:4px 16px}
+.kmd .prog-date{flex-basis:100%}
+.kmd .prog-cite{order:-1;flex-basis:100%;max-width:none;text-align:left;font-size:16px}
+}

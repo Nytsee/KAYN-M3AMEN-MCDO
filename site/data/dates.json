@@ -1,0 +1,1662 @@
+{
+ "source": "Planning Animations musicale Jamal.xlsx",
+ "genere_le": "2026-12-14",
+ "types": {
+  "live": "Live band",
+  "dj": "DJ",
+  "karaoke": "Karaoké",
+  "ahwach": "Ahwach"
+ },
+ "villes": [
+  {
+   "id": "tanger",
+   "nom": "Tanger",
+   "sites": [
+    "Tanger Marjane"
+   ]
+  },
+  {
+   "id": "tetouan",
+   "nom": "Tétouan",
+   "sites": [
+    "Tétouan"
+   ]
+  },
+  {
+   "id": "nador",
+   "nom": "Nador",
+   "sites": [
+    "Nador"
+   ]
+  },
+  {
+   "id": "berkane",
+   "nom": "Berkane",
+   "sites": [
+    "Berkane"
+   ]
+  },
+  {
+   "id": "oujda",
+   "nom": "Oujda",
+   "sites": [
+    "Oujda"
+   ]
+  },
+  {
+   "id": "fes",
+   "nom": "Fès",
+   "sites": [
+    "Fès"
+   ]
+  },
+  {
+   "id": "meknes",
+   "nom": "Meknès",
+   "sites": [
+    "Meknès"
+   ]
+  },
+  {
+   "id": "kenitra",
+   "nom": "Kénitra",
+   "sites": [
+    "Kénitra"
+   ]
+  },
+  {
+   "id": "rabat-sale",
+   "nom": "Rabat & Salé",
+   "sites": [
+    "Salé",
+    "Hay Riad"
+   ]
+  },
+  {
+   "id": "mohammedia",
+   "nom": "Mohammédia",
+   "sites": [
+    "Mohammédia"
+   ]
+  },
+  {
+   "id": "casablanca",
+   "nom": "Casablanca",
+   "sites": [
+    "Aïn Diab",
+    "Corniche",
+    "Dar Bouazza"
+   ]
+  },
+  {
+   "id": "el-jadida",
+   "nom": "El Jadida",
+   "sites": [
+    "El Jadida"
+   ]
+  },
+  {
+   "id": "safi",
+   "nom": "Safi",
+   "sites": [
+    "Safi"
+   ]
+  },
+  {
+   "id": "marrakech",
+   "nom": "Marrakech",
+   "sites": [
+    "Marrakech Drive"
+   ]
+  },
+  {
+   "id": "agadir",
+   "nom": "Agadir",
+   "sites": [
+    "Agadir Drive"
+   ]
+  },
+  {
+   "id": "ouarzazate",
+   "nom": "Ouarzazate",
+   "sites": [
+    "Ouarzazate"
+   ]
+  },
+  {
+   "id": "laayoune",
+   "nom": "Laâyoune",
+   "sites": [
+    "Laâyoune"
+   ]
+  }
+ ],
+ "semaines": {
+  "s1": {
+   "du": "2026-12-19",
+   "au": "2026-12-19",
+   "jours": [
+    {
+     "date": "2026-12-19",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "dj"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    }
+   ]
+  },
+  "s2": {
+   "du": "2026-12-25",
+   "au": "2026-12-26",
+   "jours": [
+    {
+     "date": "2026-12-25",
+     "jour": "Ve",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "dj"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "dj"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "karaoke"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "dj"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "dj"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "dj"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    }
+   ]
+  },
+  "s3": {
+   "du": "2027-01-01",
+   "au": "2027-01-02",
+   "jours": [
+    {
+     "date": "2027-01-01",
+     "jour": "Ve",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "dj"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "karaoke"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "dj"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "dj"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "karaoke"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "karaoke"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "dj"
+      }
+     ]
+    }
+   ]
+  },
+  "s4": {
+   "du": "2027-01-09",
+   "au": "2027-01-10",
+   "jours": [
+    {
+     "date": "2027-01-09",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "dj"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "dj"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "karaoke"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-10",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "dj"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "dj"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "karaoke"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    }
+   ]
+  },
+  "s5": {
+   "du": "2027-01-14",
+   "au": "2027-01-16",
+   "jours": [
+    {
+     "date": "2027-01-14",
+     "jour": "Je",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "dj"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "karaoke"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "dj"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "jour": "Ve",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "dj"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "ahwach"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "ahwach"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "karaoke"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "ahwach"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "ahwach"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "ahwach"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "ahwach"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "ahwach"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "dj"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "dj"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    }
+   ]
+  },
+  "s6": {
+   "du": "2027-01-22",
+   "au": "2027-01-23",
+   "jours": [
+    {
+     "date": "2027-01-22",
+     "jour": "Ve",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "dj"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "dj"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "karaoke"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "dj"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "dj"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "karaoke"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    }
+   ]
+  },
+  "s7": {
+   "du": "2027-01-29",
+   "au": "2027-01-30",
+   "jours": [
+    {
+     "date": "2027-01-29",
+     "jour": "Ve",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "dj"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "dj"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "live"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "karaoke"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "live"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "dj"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "live"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "jour": "Sa",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Marjane",
+       "type": "live"
+      },
+      {
+       "ville": "tetouan",
+       "site": "Tétouan",
+       "type": "live"
+      },
+      {
+       "ville": "nador",
+       "site": "Nador",
+       "type": "live"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "live"
+      },
+      {
+       "ville": "oujda",
+       "site": "Oujda",
+       "type": "dj"
+      },
+      {
+       "ville": "fes",
+       "site": "Fès",
+       "type": "live"
+      },
+      {
+       "ville": "meknes",
+       "site": "Meknès",
+       "type": "live"
+      },
+      {
+       "ville": "kenitra",
+       "site": "Kénitra",
+       "type": "karaoke"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "live"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "live"
+      },
+      {
+       "ville": "mohammedia",
+       "site": "Mohammédia",
+       "type": "karaoke"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "live"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Dar Bouazza",
+       "type": "live"
+      },
+      {
+       "ville": "el-jadida",
+       "site": "El Jadida",
+       "type": "live"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "dj"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "live"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "live"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "dj"
+      },
+      {
+       "ville": "laayoune",
+       "site": "Laâyoune",
+       "type": "dj"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
