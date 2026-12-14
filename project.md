@@ -8,7 +8,7 @@ Ce dossier contient tout ce qu'il faut pour reprendre le développement : le sit
 ## Contenu du dossier
 
 ```
-PASSATION.md        ← ce document : commencer par lui
+project.md          ← ce document : commencer par lui
 site/               ← la landing page, prête à ouvrir
   index.html          toute la page
   css/styles.css      polices, couleurs, ambiances jour/nuit/pluie, animations
