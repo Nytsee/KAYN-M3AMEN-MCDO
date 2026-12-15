@@ -39,8 +39,8 @@ Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `
 - **Dates de la campagne**, **code promo « KAYNMAYDAR »**, **« Tirage fin janvier »** : exemples.
 - **Voiture** : visuel du Jetour T2 fourni par l'agence (`assets/img/jetour-t2.webp`), à faire valider par la marque.
 - **Typographie** : Anton tient lieu de Speedee Condensed Bold ; remplacer les fichiers de `assets/fonts/` et la règle `@font-face`.
-- **Badges App Store et Google Play** (section F l'app, `.store` dans `index.html`) : liens vers les fiches de l'app McDonald's (App Store `id1217507712`, Google Play `com.mcdonalds.mobileapp`), ouverts dans un nouvel onglet. Ce sont les badges officiels en français (`assets/img/badges/`, SVG 191 × 57), à ne pas modifier. Ils apparaissent deux fois : section F l'app et section voiture (`#siyara`).
-- **Liens** : « App Store », « Google Play » du pied de page, « Commander », « Trouver mon restaurant » pointent vers des ancres de la page.
+- **Badges App Store et Google Play** (section F l'app, `.store` dans `index.html`) : liens vers les fiches de l'app McDonald's (App Store `id1217507712`, Google Play `com.mcdonalds.mobileapp`), ouverts dans un nouvel onglet. Ce sont les badges officiels en français (`assets/img/badges/`, SVG 191 × 57), à ne pas modifier. Ils apparaissent trois fois : section F l'app, section voiture (`#siyara`) et pied de page, sous « Télécharger l'application maintenant ! ».
+- **Liens** : « Commander » pointe vers une ancre de la page.
 - **Mentions légales**, règlement du jeu, mentions Pokémon et Tabasco : entre crochets dans le pied de page.
 - **Textes en darija** : propositions à valider.
 

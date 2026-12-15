@@ -20,7 +20,7 @@ Aucun build, aucun paquet à installer. Ne pas en ajouter sans demander.
 - `data/dates.json` — le programme, généré depuis le planning xlsx et rangé par semaine (voir Fonctionnement).
 - `assets/img/` — logo, visuels du casting (`cast-*`), affiches (`affiche-*`), voiture, pluie.
 - `assets/audio/` — le morceau, chargé seulement au clic.
-- `assets/fonts/` — Anton, Barlow, Barlow Condensed (auto-hébergées).
+- `assets/fonts/` — Anton, Barlow, Barlow Condensed (auto-hébergées) ; `McDo/` : Speedee Light, Regular, Bold (police McDonald's).
 
 Sections (`id`) : `top` (hero : slider des activités), `programme`, `spicy`, `app` (Spin & Win), `siyara` (voiture), `famille` (Happy Meal Pokémon), `delivery`, pied de page.
 
@@ -44,7 +44,7 @@ Sections (`id`) : `top` (hero : slider des activités), `programme`, `spicy`, `a
 - **Personnages sous licence** (Pokémon, etc.) : ne jamais les redessiner ni les générer ; n'utiliser que les fichiers officiels fournis, tels quels.
 - **Pas de références à d'autres aliments** que ceux de McDonald's.
 - **Pas de texte violet**. Couleurs : rouge `#DB0007`, jaune `#FFBC0D`, crème `#FFF6DC`, nuit `#1B0652` / `#1A0530`.
-- **Typographie** : Anton tient lieu de Speedee Condensed Bold en attendant les fichiers officiels.
+- **Typographie** : Anton tient lieu de Speedee Condensed Bold en attendant les fichiers officiels. Speedee (police McDonald's, non condensée) est dans `assets/fonts/McDo/` ; seul Speedee Bold est déclaré (`font-family:'Speedee'`), utilisé pour l'instant par les rubans du pied de page (`.dl-rubans`).
 - Les textes sont en français et en darija (écrite en lettres latines). Ne pas réécrire les lignes en darija sans validation.
 - Communication enfants : ne jamais inciter un enfant à manger ou à demander.
 

@@ -1,4 +1,5 @@
 @font-face{font-family:'Anton';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/anton-400.woff2) format('woff2')}
+@font-face{font-family:'Speedee';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Bold.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Bold.woff) format('woff')}
 @font-face{font-family:'Barlow';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-600.woff2) format('woff2')}
 @font-face{font-family:'Barlow';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-700.woff2) format('woff2')}
 @font-face{font-family:'Barlow';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-800.woff2) format('woff2')}
@@ -250,6 +251,22 @@ html{scroll-behavior:auto}
 .kmd .store:hover{transform:translateY(-3px)}
 .kmd .store img{display:block;width:auto;height:57px} /* badges SVG officiels, 191 × 57 */
 .kmd .app-stores-siyara{justify-content:center;margin-top:34px}
+.kmd .app-dl-centre{align-items:center;margin-top:8px} /* pied de page : titre et badges centrés */
+.kmd .app-dl-centre .app-stores{justify-content:center}
+/* pied de page : deux rubans défilants croisés en Speedee (typo McDonald's), même principe que .track du haut de page */
+.kmd .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.kmd .dl-rubans{position:relative;flex:none;width:100vw;height:clamp(120px,13vw,190px);margin:clamp(4px,1vw,14px) 0}
+.kmd .dl-ruban{position:absolute;left:-6%;right:-6%;top:50%;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.kmd .dl-ruban-avant{z-index:2;background:#DB0007;color:#FFFFFF;transform:translateY(-50%) rotate(-3deg)}
+.kmd .dl-ruban-arriere{z-index:1;background:#FFBC0D;color:#7A0004;transform:translateY(-50%) rotate(2.5deg)}
+.kmd .dl-track{font-family:'Speedee','Anton',sans-serif;font-weight:700;font-size:clamp(24px,3.2vw,46px);line-height:1;text-transform:uppercase;white-space:nowrap;padding:.38em 0 .3em}
+.kmd .dl-track>span{padding-right:.5em}
+.kmd .dl-track-inverse{animation-direction:reverse;animation-duration:46s}
+@media (max-width:600px){
+.kmd .dl-rubans{height:150px}
+.kmd .dl-ruban-avant{transform:translateY(-50%) rotate(-6deg)}
+.kmd .dl-ruban-arriere{transform:translateY(-50%) rotate(5deg)}
+}
 /* programme : en-tête « Fel restau », texte à gauche et affiche à droite (empilés sous 768 px) */
 .kmd .fel-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(28px,5vw,80px)}
 .kmd .fel-texte{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,30px);min-width:0}
