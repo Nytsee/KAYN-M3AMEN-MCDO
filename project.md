@@ -16,7 +16,7 @@ site/               ← la landing page, prête à ouvrir
   data/dates.json     le programme par semaine (s1 à s7), généré depuis sources/dates/
   assets/img/         logo, casting, affiches, voiture, pluie
   assets/audio/       le morceau de Shayfeen
-  assets/fonts/       Anton, Barlow, Barlow Condensed
+  assets/fonts/McDo/  Speedee (police officielle McDonald's)
   README.md           intégration dans l'app et réglages
   CLAUDE.md           consignes du projet et règles de marque (à lire même sans Claude)
 sources/dates/      ← planning des animations (xlsx) et planning_to_json.py qui produit site/data/dates.json
@@ -72,7 +72,7 @@ Corrigé le 11 décembre 2026, dans `css/styles.css` :
 - Les mentions légales, le règlement du jeu et les mentions Pokémon et Tabasco, entre crochets dans le pied de page.
 - Les photos du casting (maquettes) : à remplacer par les images du shooting final.
 - Le visuel du Jetour T2 : à faire valider par la marque.
-- La police Anton remplace Speedee Condensed Bold en attendant les fichiers officiels.
+- Police : Speedee (officielle McDonald's) sur toute la page ; Anton et Barlow ne sont plus utilisées.
 - Les textes en darija : propositions à faire valider. Ne pas les réécrire sans validation.
 
 **Droits à obtenir**

@@ -38,7 +38,6 @@ Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `
 - **Programme** : la page n'affiche qu'une semaine, choisie dans `index.html` par `data-semaine="1"` sur `<section id="programme">` (1 à 7) : à changer chaque semaine. Données : `data/dates.json`, rangé par semaine (s1 à s7) et généré depuis le planning xlsx (`python3 sources/dates/planning_to_json.py`). Les dates de janvier sont saisies en 2026 dans le planning ; le script les passe en 2027 (seule année où elles tombent les jours indiqués) : à faire corriger dans le fichier source. Pas d'horaires dans le planning : la colonne heure a été retirée. Orthographe des villes et sites harmonisée (Mohammédia, Berkane, Laâyoune, Aïn Diab…) : à faire valider.
 - **Dates de la campagne**, **code promo « KAYNMAYDAR »**, **« Tirage fin janvier »** : exemples.
 - **Voiture** : visuel du Jetour T2 fourni par l'agence (`assets/img/jetour-t2.webp`), à faire valider par la marque.
-- **Typographie** : Anton tient lieu de Speedee Condensed Bold ; remplacer les fichiers de `assets/fonts/` et la règle `@font-face`.
 - **Badges App Store et Google Play** (section F l'app, `.store` dans `index.html`) : liens vers les fiches de l'app McDonald's (App Store `id1217507712`, Google Play `com.mcdonalds.mobileapp`), ouverts dans un nouvel onglet. Ce sont les badges officiels en français (`assets/img/badges/`, SVG 191 × 57), à ne pas modifier. Ils apparaissent trois fois : section F l'app, section voiture (`#siyara`) et pied de page, sous « Télécharger l'application maintenant ! ».
 - **Liens** : « Commander » pointe vers une ancre de la page.
 - **Mentions légales**, règlement du jeu, mentions Pokémon et Tabasco : entre crochets dans le pied de page.
@@ -61,4 +60,4 @@ Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `
 
 - Musique : Shayfeen, « Wach Kayn Maydar » (prod. Yo Asel) — droits à obtenir pour cet usage.
 - Visuels du casting : maquettes ; à remplacer par les images du shooting final.
-- Polices Anton, Barlow et Barlow Condensed : licence SIL Open Font.
+- Police Speedee (`assets/fonts/McDo/`) : police propriétaire McDonald's, fournie par le client ; usage réservé à la marque.

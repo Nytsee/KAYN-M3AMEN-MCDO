@@ -1,10 +1,10 @@
-@font-face{font-family:'Anton';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/anton-400.woff2) format('woff2')}
-@font-face{font-family:'Speedee';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Bold.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Bold.woff) format('woff')}
-@font-face{font-family:'Barlow';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-600.woff2) format('woff2')}
-@font-face{font-family:'Barlow';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-700.woff2) format('woff2')}
-@font-face{font-family:'Barlow';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-800.woff2) format('woff2')}
-@font-face{font-family:'Barlow Condensed';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-condensed-700.woff2) format('woff2')}
-@font-face{font-family:'Barlow Condensed';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/barlow-condensed-800.woff2) format('woff2')}
+/* Speedee, police officielle McDonald's (assets/fonts/McDo) :
+   'Speedee' = texte, poids 300 Light, 400–600 Regular, 700–900 Bold ;
+   'Speedee Titre' = titres, toujours Bold quel que soit le poids demandé (remplace Anton). */
+@font-face{font-family:'Speedee';font-weight:300;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Light.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Light.woff) format('woff')}
+@font-face{font-family:'Speedee';font-weight:400 600;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Regular.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Regular.woff) format('woff')}
+@font-face{font-family:'Speedee';font-weight:700 900;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Bold.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Bold.woff) format('woff')}
+@font-face{font-family:'Speedee Titre';font-weight:100 900;font-style:normal;font-display:swap;src:url(../assets/fonts/McDo/Speedee-Bold.woff2) format('woff2'),url(../assets/fonts/McDo/Speedee-Bold.woff) format('woff')}
 
 body{margin:0;background:#1B0652}
 html{scroll-behavior:smooth}
@@ -144,8 +144,11 @@ a{color:inherit}a:hover{color:inherit}
 .kmd .sl.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .45s ease}
 .kmd .sl-in{position:relative;z-index:1;height:100%;max-width:1280px;margin:0 auto;padding:clamp(18px,2.2vw,32px) clamp(18px,4vw,56px) clamp(150px,13.5vw,200px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,48px)}
 .kmd .sl-txt{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.kmd .sl-txt h2{font-size:clamp(40px,6vw,88px)}
+.kmd .sl-txt .a5{position:relative;z-index:3} /* boutons du slider au-dessus des photos */
+@media (min-width:761px){.kmd .sl-txt .a5 .btn{font-size:clamp(16px,1.35vw,19px) !important;padding:14px 20px !important}} /* Speedee est plus large qu'Anton : les mots longs (COLLECTION, MCDELIVERY) doivent tenir dans la colonne */
 .kmd .sl-txt [data-if="rain"] .btn{position:relative;z-index:3} /* bandeau pluie au-dessus de la photo du casting (mobile) */
-.kmd .ghost{position:absolute;left:0;top:7%;z-index:0;display:flex;width:max-content;white-space:nowrap;font-family:'Anton',sans-serif;font-size:clamp(150px,21vw,320px);line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.2);pointer-events:none;animation:kmd-run 24s linear infinite}
+.kmd .ghost{position:absolute;left:0;top:7%;z-index:0;display:flex;width:max-content;white-space:nowrap;font-family:'Speedee Titre',sans-serif;font-size:clamp(150px,21vw,320px);line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.2);pointer-events:none;animation:kmd-run 24s linear infinite}
 .kmd .ghost span{padding-right:.35em}
 .kmd .sl.on .a1{animation:hs-pop .55s cubic-bezier(.2,1.3,.3,1) .05s both}
 .kmd .sl.on .a2{animation:hs-line .6s cubic-bezier(.15,.9,.25,1) .14s both}
@@ -174,7 +177,7 @@ a{color:inherit}a:hover{color:inherit}
 .kmd .hs-nav{position:absolute;left:0;right:0;bottom:0;z-index:3;background:linear-gradient(180deg,rgba(26,5,48,0) 0%,rgba(26,5,48,.82) 34%,#1A0530 100%);padding:34px 0 clamp(50px,7.2vw,104px);pointer-events:none}
 .kmd .hs-nav > *{pointer-events:auto} /* le dégradé du haut ne doit pas bloquer le bandeau pluie */
 .kmd .hs-tabs{flex:1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-.kmd .hs-tab{display:flex;flex-direction:column;justify-content:flex-end;gap:7px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;text-align:left;font-family:'Anton',sans-serif;font-size:clamp(13px,1.15vw,16px);letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;white-space:nowrap}
+.kmd .hs-tab{display:flex;flex-direction:column;justify-content:flex-end;gap:7px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;text-align:left;font-family:'Speedee Titre',sans-serif;font-size:clamp(13px,1.15vw,16px);letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;white-space:nowrap}
 .kmd .hs-tab.on{color:#FFBC0D}
 .kmd .hs-tab .bar{display:block;height:5px;background:rgba(255,255,255,.32);overflow:hidden}
 .kmd .hs-tab .bar i{display:block;height:100%;width:0;background:#FFBC0D}
@@ -194,6 +197,7 @@ a{color:inherit}a:hover{color:inherit}
 .kmd .hs-stage{height:740px}
 .kmd .sl-in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:start;gap:14px;padding:18px 18px 96px}
 .kmd .sl-txt{align-items:center;text-align:center}
+.kmd .sl-txt h2{font-size:clamp(36px,12vw,64px)}
 .kmd .fan{width:min(84%,330px)}
 .kmd .ghost{top:38%}
 .kmd .hs-nav{padding:26px 0 46px}
@@ -238,6 +242,7 @@ html{scroll-behavior:auto}
 .kmd .duo{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;gap:clamp(32px,4vw,56px)}
 .kmd .duo-col{flex:1 1 0;min-width:0}
 .kmd .duo-img{display:flex;justify-content:center}
+.kmd .titre-section{font-size:clamp(44px,5.6vw,84px)} /* titres de section en Speedee (Spicy, F l'app, Pokémon) */
 .kmd .duo-titre{font-size:clamp(44px,5vw,76px)} /* titre long dans une demi-colonne */
 @media (max-width:767px){
 .kmd .duo{flex-direction:column;align-items:stretch;gap:44px}
@@ -245,7 +250,7 @@ html{scroll-behavior:auto}
 }
 /* F l'app : badges officiels App Store et Google Play (fichiers d'Apple et de Google, à ne pas modifier) */
 .kmd .app-dl{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:34px}
-.kmd .app-dl-titre{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(28px,2.8vw,40px);line-height:1.1;text-transform:uppercase}
+.kmd .app-dl-titre{margin:0;font-family:'Speedee Titre',sans-serif;font-weight:400;font-size:clamp(28px,2.8vw,40px);line-height:1.1;text-transform:uppercase}
 .kmd .app-stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
 .kmd .store{display:block;line-height:0;transition:transform .18s ease}
 .kmd .store:hover{transform:translateY(-3px)}
@@ -259,7 +264,7 @@ html{scroll-behavior:auto}
 .kmd .dl-ruban{position:absolute;left:-6%;right:-6%;top:50%;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
 .kmd .dl-ruban-avant{z-index:2;background:#DB0007;color:#FFFFFF;transform:translateY(-50%) rotate(-3deg)}
 .kmd .dl-ruban-arriere{z-index:1;background:#FFBC0D;color:#7A0004;transform:translateY(-50%) rotate(2.5deg)}
-.kmd .dl-track{font-family:'Speedee','Anton',sans-serif;font-weight:700;font-size:clamp(24px,3.2vw,46px);line-height:1;text-transform:uppercase;white-space:nowrap;padding:.38em 0 .3em}
+.kmd .dl-track{font-family:'Speedee',sans-serif;font-weight:700;font-size:clamp(24px,3.2vw,46px);line-height:1;text-transform:uppercase;white-space:nowrap;padding:.38em 0 .3em}
 .kmd .dl-track>span{padding-right:.5em}
 .kmd .dl-track-inverse{animation-direction:reverse;animation-duration:46s}
 @media (max-width:600px){
@@ -280,20 +285,20 @@ html{scroll-behavior:auto}
 /* programme : choix de la ville, lignes générées depuis data/dates.json */
 .kmd .prog-filtres{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px 24px}
 .kmd .prog-ville{display:flex;align-items:center;gap:12px}
-.kmd .prog-ville label{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#FFBC0D}
-.kmd .prog-ville select{-webkit-appearance:none;appearance:none;font-family:'Anton',sans-serif;font-size:17px;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFBC0D' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center/14px 10px;border:2px solid #FFBC0D;padding:0 44px 0 16px;min-height:46px;min-width:220px;cursor:pointer}
+.kmd .prog-ville label{font-family:'Speedee',sans-serif;font-weight:800;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#FFBC0D}
+.kmd .prog-ville select{-webkit-appearance:none;appearance:none;font-family:'Speedee Titre',sans-serif;font-size:17px;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFBC0D' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center/14px 10px;border:2px solid #FFBC0D;padding:0 44px 0 16px;min-height:46px;min-width:220px;cursor:pointer}
 .kmd .prog-ville select:hover{background-color:rgba(255,188,13,.14)}
 .kmd .prog-ville select:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
 .kmd .prog-ville option{background:#1B0652;color:#FFFFFF}
 .kmd .prog-list{list-style:none;margin:0;padding:0}
 /* tablette et ordinateur : grille date | animation | ville, la ville reste à droite sur la même ligne */
-.kmd .prog-list .row{display:grid;grid-template-columns:clamp(150px,18vw,210px) minmax(0,1fr) auto;align-items:center;gap:8px clamp(16px,3vw,30px);padding:18px 12px;border-bottom:1px solid rgba(255,255,255,.28)}
-.kmd .prog-date{margin:0;flex:0 0 210px;white-space:nowrap;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(34px,3.6vw,48px);line-height:1;text-transform:uppercase;color:#FFBC0D}
+.kmd .prog-list .row{display:grid;grid-template-columns:clamp(170px,19vw,240px) minmax(0,1fr) auto;align-items:center;gap:8px clamp(16px,3vw,30px);padding:18px 12px;border-bottom:1px solid rgba(255,255,255,.28)}
+.kmd .prog-date{margin:0;flex:0 0 210px;white-space:nowrap;font-family:'Speedee Titre',sans-serif;font-weight:400;font-size:clamp(28px,2.8vw,40px);line-height:1;text-transform:uppercase;color:#FFBC0D}
 .kmd .prog-date span{font-size:.5em;color:#FFFFFF}
 .kmd .prog-main{flex:1 1 320px;min-width:0}
-.kmd .prog-titre{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(26px,2.8vw,38px);line-height:1.05;text-transform:uppercase;color:#FFFFFF}
-.kmd .prog-lieu{margin:6px 0 0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;letter-spacing:.05em;text-transform:uppercase;color:#E9DEFF}
-.kmd .prog-cite{margin:0;max-width:200px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:.08em;text-transform:uppercase;text-align:right;color:#FFBC0D}
+.kmd .prog-titre{margin:0;font-family:'Speedee Titre',sans-serif;font-weight:400;font-size:clamp(26px,2.8vw,38px);line-height:1.05;text-transform:uppercase;color:#FFFFFF}
+.kmd .prog-lieu{margin:6px 0 0;font-family:'Speedee',sans-serif;font-weight:700;font-size:20px;letter-spacing:.05em;text-transform:uppercase;color:#E9DEFF}
+.kmd .prog-cite{margin:0;max-width:200px;font-family:'Speedee',sans-serif;font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:.08em;text-transform:uppercase;text-align:right;color:#FFBC0D}
 .kmd .prog-msg{margin:18px 0 0;font-size:18px;font-weight:700;color:#FFFFFF}
 @media (max-width:600px){
 .kmd .prog-filtres{justify-content:flex-start;width:100%}
