@@ -16,7 +16,7 @@ Aucun build, aucun paquet à installer. Ne pas en ajouter sans demander.
 
 - `index.html` — toute la page, section par section (voir les ancres ci-dessous). Les styles de mise en page sont en attributs `style` : c'est un export de maquette, à factoriser en classes au fil des retouches, pas d'un seul coup.
 - `css/styles.css` — polices, variables de thème, ambiances jour/nuit/pluie, animations.
-- `js/main.js` — état de la page (ambiance, pluie, musique, ville du programme, roue) et API `window.KMD`.
+- `js/main.js` — état de la page (ambiance, pluie, musique, ville du programme) et API `window.KMD`.
 - `data/dates.json` — le programme, généré depuis le planning xlsx et rangé par semaine (voir Fonctionnement).
 - `assets/img/` — logo, visuels du casting (`cast-*`), affiches (`affiche-*`), voiture, pluie.
 - `assets/audio/` — le morceau, chargé seulement au clic.
@@ -27,7 +27,9 @@ Sections (`id`) : `top` (hero : slider des activités), `programme`, `spicy`, `a
 ## Fonctionnement
 
 - La racine est `<div id="kmd" class="kmd …">`. `render()` dans `js/main.js` pose les classes `is-day` / `is-night`, `is-rain`, `is-playing` ; tout le reste se règle en CSS à partir de ces classes.
-- Boutons pilotés par attributs : `data-mode`, `data-act="rain|music|spin"`. Blocs conditionnels : `data-if="rain|playing|paused"`.
+- **Sections image + texte en 50 / 50** (`#app`, `#delivery`) : classes `.duo` (conteneur flex), `.duo-col` (chaque bloc), `.duo-img` (bloc image), `.duo-titre` (titre long réduit pour tenir dans une demi-colonne). Sous 768 px, les blocs s'empilent dans l'ordre du HTML. Une nouvelle section du même type doit les réutiliser.
+- **Arrondi des boutons** : 11 px pour tous les boutons (`.btn`, barre du haut, flèches du slider, liste des villes), réglé par une seule variable `--btn-radius` sur `.kmd` dans `css/styles.css`. Un nouveau bouton doit l'utiliser (`border-radius:var(--btn-radius)`). Le groupe Auto/Jour/Nuit est arrondi comme un seul bloc (`.mode-group`).
+- Boutons pilotés par attributs : `data-mode`, `data-act="rain|music"`. Blocs conditionnels : `data-if="rain|playing|paused"`.
 - **Hero = slider de 7 écrans** (`.sl[data-sl="0…6"]`) : logo, puis une activité par écran. Il avance tout seul toutes les 5,5 s (`SLIDE_MS` dans `js/main.js`, à garder égal à la durée de `hs-fill` dans le CSS), se met en pause au survol de la souris, se pilote par les onglets (`.hs-tab[data-go]`), les flèches et le balayage au doigt. L'écran actif porte la classe `on` ; toutes les animations d'entrée sont en CSS (`.sl.on …`).
 - **Musique** : elle démarre toute seule (`startMusic`). Les navigateurs bloquent le son avant un premier geste : dans ce cas elle part au premier clic ou toucher. Le bouton de la barre du haut sert à la couper. Dans l'app, la vue web doit autoriser le son sans geste (voir le commentaire dans `js/main.js`).
 - **Programme** : une seule semaine affichée, choisie en dur dans `index.html` par `<section id="programme" data-semaine="1">` (1 à 7 = S1 à S7 du planning ; changer ce chiffre pour passer à la semaine suivante). Un seul filtre : la ville (`select[data-ville-select]`, `state.ville`), avec « Tout » (`'all'`) en premier et sélectionné par défaut. Chaque ligne affiche le nom de sa ville (`.prog-cite`) : à partir de 601 px, chaque ligne est une grille date | animation | ville, la ville toujours à droite sur la même ligne ; en dessous (mobile), la ville passe au-dessus de la date. `buildProgramme()` dans `js/main.js` construit les lignes de cette semaine à partir de `data/dates.json`, puis `render()` n'affiche que celles de la ville choisie ; si aucune ne correspond, le message `[data-prog-vide]` s'affiche. Une semaine qui n'existe pas affiche le message d'erreur de chargement, avec la cause dans la console. Le JSON ne se modifie pas à la main : il est régénéré depuis `sources/dates/Planning Animations musicale Jamal.xlsx` avec `python3 sources/dates/planning_to_json.py` (depuis la racine du projet, nécessite `openpyxl`). Structure : `semaines.s1` … `s7` (S1 à S7 du planning), chacune avec `du`, `au` et `jours[] = { date, jour, animations[] = { ville, site, type } }` ; plus `villes[]` et `types`. Quatre types : `live` (Live band : toute cellule C1, C2… C6, quel que soit le style écrit dessous), `dj` (dont « DJ local »), `karaoke`, `ahwach`. Les noms de villes et de sites sont harmonisés dans les tables du script. La page doit être servie en HTTP (pas en `file://`) pour charger le JSON.
@@ -38,6 +40,7 @@ Sections (`id`) : `top` (hero : slider des activités), `programme`, `spicy`, `a
 - **Logo** : `assets/img/crazy-days-kayn-may-dar.svg` est le logotype validé par le client. Ne pas le redessiner, le recolorer, le déformer ni lui ajouter d'effet autre qu'une ombre portée.
 - **Logo McDonald's** (`mcdonalds-badge.svg`) : jamais collé au logotype ni intégré dedans ; ne pas utiliser les arches comme lettre.
 - **Pas d'imagerie de Noël** ni de fête étrangère (sapins, neige, flocons, cadeaux de Noël).
+- **Badges App Store et Google Play** (`assets/img/badges/`) : fichiers officiels d'Apple et de Google, à utiliser tels quels (pas d'arrondi, de recoloration ni de redessin).
 - **Personnages sous licence** (Pokémon, etc.) : ne jamais les redessiner ni les générer ; n'utiliser que les fichiers officiels fournis, tels quels.
 - **Pas de références à d'autres aliments** que ceux de McDonald's.
 - **Pas de texte violet**. Couleurs : rouge `#DB0007`, jaune `#FFBC0D`, crème `#FFF6DC`, nuit `#1B0652` / `#1A0530`.
@@ -47,11 +50,11 @@ Sections (`id`) : `top` (hero : slider des activités), `programme`, `spicy`, `a
 
 ## Contenu provisoire (ne pas présenter comme définitif)
 
-Dates et restaurants du programme, dates de campagne, code promo « KAYNMAYDAR », lots de la roue, « Tirage fin janvier », liens des boutons (ancres internes), mentions légales entre crochets, visuels du casting (maquettes), visuel du Jetour T2, droits du morceau de Shayfeen. Détail dans README.md.
+Dates et restaurants du programme, dates de campagne, code promo « KAYNMAYDAR », « Tirage fin janvier », liens des boutons (ancres internes), mentions légales entre crochets, visuels du casting (maquettes), visuel du Jetour T2, droits du morceau de Shayfeen. Détail dans README.md.
 
 ## Vérifications avant de dire que c'est fini
 
 - Ouvrir la page en 1440 px et en 390 px de large, en ambiance jour, nuit et pluie.
-- Tester : slider du hero (avance seul, onglets, flèches, pause au survol), programme (semaine de `data-semaine`, choix de la ville), roue, son, aucun message d'erreur dans la console.
+- Tester : slider du hero (avance seul, onglets, flèches, pause au survol), programme (semaine de `data-semaine`, choix de la ville), badges App Store et Google Play, son, aucun message d'erreur dans la console.
 - Les animations doivent se couper avec `prefers-reduced-motion`.
 - Non testé à ce jour : l'app McDonald's, de vrais téléphones iOS/Android, l'option météo.

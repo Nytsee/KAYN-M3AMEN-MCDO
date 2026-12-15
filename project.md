@@ -12,7 +12,7 @@ project.md          ← ce document : commencer par lui
 site/               ← la landing page, prête à ouvrir
   index.html          toute la page
   css/styles.css      polices, couleurs, ambiances jour/nuit/pluie, animations
-  js/main.js          slider, ambiance, pluie, musique, programme par ville, roue, API window.KMD
+  js/main.js          slider, ambiance, pluie, musique, programme par ville, API window.KMD
   data/dates.json     le programme par semaine (s1 à s7), généré depuis sources/dates/
   assets/img/         logo, casting, affiches, voiture, pluie
   assets/audio/       le morceau de Shayfeen
@@ -49,7 +49,7 @@ Vérifié le 11 décembre 2026 dans Chrome, en 1440 px et en 390 px, en ambiance
 - Aucune erreur dans la console, aucune image cassée, pas de défilement horizontal sur mobile.
 - Slider : il avance seul toutes les 5,5 s, les onglets et les flèches marchent, il se met en pause au survol.
 - Programme (14 décembre 2026) : 280 animations sur 7 semaines générées depuis le planning xlsx dans `site/data/dates.json`. La page n'affiche que la semaine choisie par `data-semaine` sur `<section id="programme">` filtrée par ville (« Tout » par défaut), avec le nom de la ville sur chaque ligne. Testé avec les semaines 1, 5 et 7 : chaque ville affiche exactement ses animations de la semaine ; testé en 1440 px et 390 px, jour, nuit et pluie, sans erreur.
-- Roue : le lot annoncé est celui qui s'arrête sous la flèche, et un second clic pendant qu'elle tourne est ignoré.
+- Section F l'app (15 décembre 2026) : la roue de démo est retirée, remplacée par « Télécharge l'application » et les badges officiels App Store et Google Play, cliquables (nouvel onglet). Les mêmes badges remplacent « Je tente ma chance » dans la section voiture.
 - Son : il démarre seul, se coupe et se relance avec le bouton.
 - Animations réduites (`prefers-reduced-motion`) : tout reste visible, la voiture est à sa place. Testé en appliquant les mêmes règles CSS dans la page, pas en changeant le réglage du système.
 
@@ -67,9 +67,8 @@ Corrigé le 11 décembre 2026, dans `css/styles.css` :
 
 **Contenu provisoire à remplacer avant mise en ligne**
 - Le programme vient du planning xlsx (`sources/dates/`) : à régénérer à chaque nouvelle version du planning. Passer `data-semaine` à la semaine suivante dans `index.html` chaque semaine. Points à valider : les horaires (absents du planning), les dates de janvier (saisies en 2026 dans le planning, passées en 2027), l'orthographe des villes et sites.
-- Les dates de campagne, le code promo « KAYNMAYDAR », les lots de la roue, « Tirage fin janvier ».
-- Les liens « App Store », « Google Play », « Commander », « Trouver mon restaurant », qui pointent pour l'instant vers des ancres de la page.
-- Le lien profond vers le vrai Spin & Win (`spinUrl`), à demander à l'équipe app.
+- Les dates de campagne, le code promo « KAYNMAYDAR », « Tirage fin janvier ».
+- Les liens « App Store » et « Google Play » du pied de page, « Commander », « Trouver mon restaurant », qui pointent pour l'instant vers des ancres de la page.
 - Les mentions légales, le règlement du jeu et les mentions Pokémon et Tabasco, entre crochets dans le pied de page.
 - Les photos du casting (maquettes) : à remplacer par les images du shooting final.
 - Le visuel du Jetour T2 : à faire valider par la marque.

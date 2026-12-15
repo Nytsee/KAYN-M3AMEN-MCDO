@@ -9,7 +9,7 @@ body{margin:0;background:#1B0652}
 html{scroll-behavior:smooth}
 a{color:inherit}a:hover{color:inherit}
 .kmd *{box-sizing:border-box}
-.kmd{--ink:#7A0004;--head2:#DB0007;--shadow:#1A0530;--app-bg:radial-gradient(ellipse 80% 70% at 50% 105%,#FFF6DC 0%,#FAE1A1 30%,#FEC327 62%,#FFBC0D 100%);--fam-bg:#FFF6DC;--fam-top:#FFF6DC;--chip-bg:#DB0007;--chip-fg:#FFFFFF}
+.kmd{--btn-radius:11px;--ink:#7A0004;--head2:#DB0007;--shadow:#1A0530;--app-bg:radial-gradient(ellipse 80% 70% at 50% 105%,#FFF6DC 0%,#FAE1A1 30%,#FEC327 62%,#FFBC0D 100%);--fam-bg:#FFF6DC;--fam-top:#FFF6DC;--chip-bg:#DB0007;--chip-fg:#FFFFFF}
 .kmd.is-night{--ink:#FFF6DC;--head2:#FFBC0D;--shadow:#000000;--app-bg:radial-gradient(ellipse 95% 80% at 50% 110%,#FF7A1A 0%,#DB0007 24%,#8C1AA6 56%,#2A0A7A 100%);--fam-bg:linear-gradient(180deg,#1B0652 0%,#3A0F8F 100%);--fam-top:#1B0652;--chip-bg:#FFBC0D;--chip-fg:#7A0004}
 .kmd .ink{color:var(--ink);transition:color .8s ease}
 .kmd .head2{color:var(--head2);transition:color .8s ease}
@@ -73,7 +73,6 @@ a{color:inherit}a:hover{color:inherit}
 .kmd .float-b{animation:kmd-float 7.5s ease-in-out -2s infinite}
 .kmd .twinkle{animation:kmd-twinkle 3.2s ease-in-out infinite}
 .kmd .twinkle2{animation:kmd-twinkle 4.4s ease-in-out -1.5s infinite}
-.kmd .wheel{transition:transform 4.2s cubic-bezier(.12,.72,.1,1)}
 .kmd .lockup-in{animation:kmd-slam .7s cubic-bezier(.2,1.4,.3,1) both}
 .kmd .crew img{animation:kmd-up .9s cubic-bezier(.2,.9,.2,1) both}
 .kmd .crew img:nth-child(1){animation-delay:.25s}
@@ -219,21 +218,53 @@ a{color:inherit}a:hover{color:inherit}
 }
 @media (prefers-reduced-motion:reduce){
 .kmd *{animation:none !important}
-.kmd .wheel{transition:none}
 html{scroll-behavior:auto}
 }
 
 .kmd [hidden]{display:none !important}
+
+/* arrondi des boutons : une seule valeur, --btn-radius (11px) */
+.kmd .btn,.kmd button[data-act="rain"],.kmd button[data-act="music"],.kmd .hs-arrow,.kmd .prog-ville select{border-radius:var(--btn-radius)}
+.kmd .mode-group{border-radius:var(--btn-radius)}
+.kmd .mode-group button:first-child{border-radius:calc(var(--btn-radius) - 2px) 0 0 calc(var(--btn-radius) - 2px)}
+.kmd .mode-group button:last-child{border-radius:0 calc(var(--btn-radius) - 2px) calc(var(--btn-radius) - 2px) 0}
 .kmd button[data-mode]{background:transparent;color:#FFFFFF}
 .kmd button[data-mode][aria-pressed="true"]{background:#FFFFFF;color:#B80006}
 .kmd button[data-act="rain"]{background:transparent;color:#FFFFFF}
 .kmd button[data-act="rain"][aria-pressed="true"]{background:#FFFFFF;color:#B80006}
 
+/* deux blocs 50 % / 50 % image et texte (F l'app, F McDelivery), empilés dans l'ordre du HTML sous 768 px */
+.kmd .duo{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;gap:clamp(32px,4vw,56px)}
+.kmd .duo-col{flex:1 1 0;min-width:0}
+.kmd .duo-img{display:flex;justify-content:center}
+.kmd .duo-titre{font-size:clamp(44px,5vw,76px)} /* titre long dans une demi-colonne */
+@media (max-width:767px){
+.kmd .duo{flex-direction:column;align-items:stretch;gap:44px}
+.kmd .duo-titre{font-size:clamp(40px,11vw,64px)}
+}
+/* F l'app : badges officiels App Store et Google Play (fichiers d'Apple et de Google, à ne pas modifier) */
+.kmd .app-dl{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:34px}
+.kmd .app-dl-titre{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(28px,2.8vw,40px);line-height:1.1;text-transform:uppercase}
+.kmd .app-stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.kmd .store{display:block;line-height:0;transition:transform .18s ease}
+.kmd .store:hover{transform:translateY(-3px)}
+.kmd .store img{display:block;width:auto;height:57px} /* badges SVG officiels, 191 × 57 */
+.kmd .app-stores-siyara{justify-content:center;margin-top:34px}
+/* programme : en-tête « Fel restau », texte à gauche et affiche à droite (empilés sous 768 px) */
+.kmd .fel-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(28px,5vw,80px)}
+.kmd .fel-texte{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,30px);min-width:0}
+.kmd .fel-texte h2{font-size:clamp(44px,5.6vw,84px)}
+.kmd .fel-img{display:block;width:100%;max-width:460px;height:auto;justify-self:end;transform:rotate(2deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+@media (max-width:767px){
+.kmd .fel-intro{grid-template-columns:minmax(0,1fr)}
+.kmd .fel-texte h2{font-size:clamp(52px,8vw,120px)}
+.kmd .fel-img{justify-self:center;max-width:min(420px,88%)}
+}
 /* programme : choix de la ville, lignes générées depuis data/dates.json */
 .kmd .prog-filtres{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px 24px}
 .kmd .prog-ville{display:flex;align-items:center;gap:12px}
 .kmd .prog-ville label{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#FFBC0D}
-.kmd .prog-ville select{-webkit-appearance:none;appearance:none;font-family:'Anton',sans-serif;font-size:17px;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFBC0D' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center/14px 10px;border:2px solid #FFBC0D;border-radius:0;padding:0 44px 0 16px;min-height:46px;min-width:220px;cursor:pointer}
+.kmd .prog-ville select{-webkit-appearance:none;appearance:none;font-family:'Anton',sans-serif;font-size:17px;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFBC0D' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center/14px 10px;border:2px solid #FFBC0D;padding:0 44px 0 16px;min-height:46px;min-width:220px;cursor:pointer}
 .kmd .prog-ville select:hover{background-color:rgba(255,188,13,.14)}
 .kmd .prog-ville select:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
 .kmd .prog-ville option{background:#1B0652;color:#FFFFFF}

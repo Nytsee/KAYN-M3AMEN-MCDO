@@ -11,7 +11,7 @@
   var hero = document.getElementById('top');
   var audio = document.getElementById('kmd-audio');
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var state = { mode: 'auto', rain: false, playing: false, ville: null, rot: 0, spinning: false, slide: 0, paused: false };
+  var state = { mode: 'auto', rain: false, playing: false, ville: null, slide: 0, paused: false };
   function $all(sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); }
   function isNight() {
     if (state.mode === 'night') return true;
@@ -140,20 +140,6 @@
     } else { userMuted = true; audio.pause(); state.playing = false; render(); }
   }
 
-  /* ---------- Roue Spin & Win ---------- */
-  var LOTS = ['un ticket siyara', 'un McFizz Tabasco', 'tes points x2', 'un Sundae Tabasco', 'la livraison offerte', 'un nouveau tour'];
-  function spin() {
-    /* Démo : dans l'app, remplacer par un lien profond vers le vrai Spin & Win (CONFIG.spinUrl). */
-    if (CONFIG.spinUrl) { window.location.href = CONFIG.spinUrl; return; }
-    if (state.spinning) return;
-    var i = Math.floor(Math.random() * 6);
-    state.rot = Math.ceil(state.rot / 360) * 360 + 360 * 5 + (360 - (i * 60 + 30));
-    state.spinning = true;
-    document.getElementById('kmd-wheel').style.transform = 'rotate(' + state.rot + 'deg)';
-    var out = document.getElementById('kmd-result');
-    out.textContent = 'Ça tourne…';
-    setTimeout(function () { state.spinning = false; out.textContent = 'Mabrouk ! Rbe7ti ' + LOTS[i] + '.'; }, 4300);
-  }
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
     if (b.hasAttribute('data-mode')) setMode(b.getAttribute('data-mode'));
@@ -162,7 +148,6 @@
     else if (b.getAttribute('data-act') === 'hs-next') goTo(state.slide + 1);
     else if (b.getAttribute('data-act') === 'rain') setRain(!state.rain);
     else if (b.getAttribute('data-act') === 'music') toggleMusic();
-    else if (b.getAttribute('data-act') === 'spin') spin();
   });
   audio.addEventListener('pause', function () { if (state.playing) { state.playing = false; render(); } });
   setInterval(function () { if (state.mode === 'auto') render(); }, 60000); // suit l'heure sans rechargement
