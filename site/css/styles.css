@@ -213,7 +213,22 @@ a{color:inherit}a:hover{color:inherit}
 .kmd .hs-tab.on .bar i{width:100%}
 }
 
-@media (max-width:1100px){.kmd .links{display:none !important}}
+/* menu : sous 1250 px, les liens de rubrique passent dans un panneau sous la barre, ouvert par le bouton .menu-btn (à droite du lecteur) */
+.kmd .menu-btn{display:none;align-items:center;justify-content:center;min-width:48px;min-height:48px;padding:0 12px;border:2px solid #FFFFFF;border-radius:var(--btn-radius);background:transparent;color:#FFFFFF;cursor:pointer}
+.kmd .menu-btn[aria-expanded="true"]{background:#FFFFFF;color:#B80006}
+.kmd .menu-ico-close,.kmd .menu-btn[aria-expanded="true"] .menu-ico-open{display:none}
+.kmd .menu-btn[aria-expanded="true"] .menu-ico-close{display:block}
+@media (max-width:1250px){
+.kmd .menu-btn{display:inline-flex}
+.kmd .links{display:none !important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:center;gap:0 !important;padding:10px clamp(12px,3vw,32px) 18px;background:rgba(27,6,82,.97);border-bottom:3px solid #DB0007}
+.kmd.is-menu .links{display:flex !important}
+.kmd .links a.nav{width:100%;max-width:420px;text-align:center;font-size:22px !important;padding:14px 0 !important;border-bottom:1px solid rgba(255,255,255,.18)}
+.kmd .links a.nav:last-child{border-bottom:0}
+}
+/* mobile : le bouton menu reste sur la même ligne que le lecteur */
+@media (max-width:760px){.kmd .nav-actions{flex-wrap:nowrap !important;gap:6px !important}.kmd .menu-btn{min-width:44px;min-height:44px;padding:0 9px}}
+@media (max-width:400px){.kmd nav button{padding:0 6px !important}.kmd .nav-actions{gap:4px !important}.kmd nav .eq{display:none}.kmd .menu-btn{min-width:40px}}
+@media (max-width:340px){.kmd .nav-lbl{display:none}}
 @media (max-width:760px){
 .kmd nav button{font-size:13px !important;padding:0 8px !important;gap:5px !important}
 .kmd nav > div{gap:6px 8px !important;padding:6px 10px !important}
@@ -242,11 +257,12 @@ html{scroll-behavior:auto}
 .kmd .duo{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,40px);display:flex;align-items:center;gap:clamp(32px,4vw,56px)}
 .kmd .duo-col{flex:1 1 0;min-width:0}
 .kmd .duo-img{display:flex;justify-content:center}
-.kmd .titre-section{font-size:clamp(44px,5.6vw,84px)} /* titres de section en Speedee (Spicy, F l'app, Pokémon) */
-.kmd .duo-titre{font-size:clamp(44px,5vw,76px)} /* titre long dans une demi-colonne */
+/* titre h2 de toutes les sections (Fel restau, Spicy, F l'app, Collection, McDelivery ; pas la voiture, titre-vedette à part) : même taille partout,
+   deuxième ligne en <span> à la même taille, de couleur jaune ou .head2. Modèle : section #delivery */
+.kmd .titre-section{margin:0;font-family:'Speedee Titre',sans-serif;font-weight:400;font-size:clamp(44px,5vw,76px);line-height:.94;text-transform:uppercase}
 @media (max-width:767px){
 .kmd .duo{flex-direction:column;align-items:stretch;gap:44px}
-.kmd .duo-titre{font-size:clamp(40px,11vw,64px)}
+.kmd .titre-section{font-size:clamp(40px,11vw,64px)}
 }
 /* F l'app : badges officiels App Store et Google Play (fichiers d'Apple et de Google, à ne pas modifier) */
 .kmd .app-dl{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:34px}
@@ -275,11 +291,9 @@ html{scroll-behavior:auto}
 /* programme : en-tête « Fel restau », texte à gauche et affiche à droite (empilés sous 768 px) */
 .kmd .fel-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(28px,5vw,80px)}
 .kmd .fel-texte{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,30px);min-width:0}
-.kmd .fel-texte h2{font-size:clamp(44px,5.6vw,84px)}
 .kmd .fel-img{display:block;width:100%;max-width:460px;height:auto;justify-self:end;transform:rotate(2deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
 @media (max-width:767px){
 .kmd .fel-intro{grid-template-columns:minmax(0,1fr)}
-.kmd .fel-texte h2{font-size:clamp(52px,8vw,120px)}
 .kmd .fel-img{justify-self:center;max-width:min(420px,88%)}
 }
 /* programme : choix de la ville, lignes générées depuis data/dates.json */

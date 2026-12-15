@@ -11,7 +11,7 @@
   var hero = document.getElementById('top');
   var audio = document.getElementById('kmd-audio');
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var state = { mode: 'auto', rain: false, playing: false, ville: null, slide: 0, paused: false };
+  var state = { mode: 'auto', rain: false, playing: false, ville: null, slide: 0, paused: false, menu: false };
   function $all(sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); }
   function isNight() {
     if (state.mode === 'night') return true;
@@ -20,10 +20,11 @@
     return h < NIGHT_TO || h >= NIGHT_FROM;
   }
   function render() {
-    root.className = 'kmd ' + (isNight() ? 'is-night' : 'is-day') + (state.rain ? ' is-rain' : '') + (state.playing ? ' is-playing' : '');
+    root.className = 'kmd ' + (isNight() ? 'is-night' : 'is-day') + (state.rain ? ' is-rain' : '') + (state.playing ? ' is-playing' : '') + (state.menu ? ' is-menu' : '');
     $all('button[data-mode]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-mode') === state.mode)); });
     $all('button[data-act="rain"]').forEach(function (b) { b.setAttribute('aria-pressed', String(state.rain)); });
     $all('button[data-act="music"]').forEach(function (b) { b.setAttribute('aria-pressed', String(state.playing)); });
+    $all('button[data-act="menu"]').forEach(function (b) { b.setAttribute('aria-expanded', String(state.menu)); b.setAttribute('aria-label', state.menu ? 'Fermer le menu' : 'Ouvrir le menu'); });
     $all('select[data-ville-select]').forEach(function (s) { if (state.ville) s.value = state.ville; });
     var shown = 0;
     $all('li.row[data-ville]').forEach(function (li) {
@@ -140,7 +141,11 @@
     } else { userMuted = true; audio.pause(); state.playing = false; render(); }
   }
 
+  /* menu sous 1250 px : se ferme au choix d'une rubrique, avec Échap, ou au clic en dehors de la barre */
+  function setMenu(on) { if (state.menu === on) return; state.menu = on; render(); }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.menu) { setMenu(false); var m = root.querySelector('[data-act="menu"]'); if (m) m.focus(); } });
   root.addEventListener('click', function (e) {
+    if (state.menu && (e.target.closest('a.nav') || !e.target.closest('nav'))) setMenu(false);
     var b = e.target.closest('button'); if (!b) return;
     if (b.hasAttribute('data-mode')) setMode(b.getAttribute('data-mode'));
     else if (b.hasAttribute('data-go')) goTo(Number(b.getAttribute('data-go')));
@@ -148,6 +153,7 @@
     else if (b.getAttribute('data-act') === 'hs-next') goTo(state.slide + 1);
     else if (b.getAttribute('data-act') === 'rain') setRain(!state.rain);
     else if (b.getAttribute('data-act') === 'music') toggleMusic();
+    else if (b.getAttribute('data-act') === 'menu') setMenu(!state.menu);
   });
   audio.addEventListener('pause', function () { if (state.playing) { state.playing = false; render(); } });
   setInterval(function () { if (state.mode === 'auto') render(); }, 60000); // suit l'heure sans rechargement
