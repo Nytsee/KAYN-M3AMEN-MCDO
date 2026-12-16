@@ -195,7 +195,7 @@ a{color:inherit}a:hover{color:inherit}
 @keyframes hs-fill{from{width:0}to{width:100%}}
 @media (max-width:760px){
 .kmd .hs-stage{height:740px}
-.kmd .sl-in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:start;gap:14px;padding:18px 18px 96px}
+.kmd .sl-in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:start;gap:36px;padding:18px 18px 96px} /* 36 px : l'affiche ne touche pas le bouton */
 .kmd .sl-txt{align-items:center;text-align:center}
 .kmd .sl-txt h2{font-size:clamp(36px,12vw,64px)}
 .kmd .fan{width:min(84%,330px)}
@@ -231,7 +231,8 @@ a{color:inherit}a:hover{color:inherit}
 @media (max-width:340px){.kmd .nav-lbl{display:none}}
 @media (max-width:760px){
 .kmd nav button{font-size:13px !important;padding:0 8px !important;gap:5px !important}
-.kmd nav > div{gap:6px 8px !important;padding:6px 10px !important}
+.kmd nav > div{gap:6px 8px !important;padding:6px 10px 14px !important;justify-content:center !important}
+.kmd nav > div > a:first-child{flex:1 0 100%;justify-content:center} /* logo centré sur sa ligne */
 .kmd .crew img:nth-child(1),.kmd .crew img:nth-child(5){display:none}
 .kmd .crew img{width:46% !important;margin:0 -5% !important}
 .kmd .song{display:none !important}
@@ -311,7 +312,7 @@ html{scroll-behavior:auto}
 .kmd .prog-date span{font-size:.5em;color:#FFFFFF}
 .kmd .prog-main{flex:1 1 320px;min-width:0}
 .kmd .prog-titre{margin:0;font-family:'Speedee Titre',sans-serif;font-weight:400;font-size:clamp(26px,2.8vw,38px);line-height:1.05;text-transform:uppercase;color:#FFFFFF}
-.kmd .prog-lieu{margin:6px 0 0;font-family:'Speedee',sans-serif;font-weight:700;font-size:20px;letter-spacing:.05em;text-transform:uppercase;color:#E9DEFF}
+.kmd .prog-lieu{margin:6px 0 0;font-family:'Speedee',sans-serif;font-weight:700;font-size:20px;letter-spacing:.05em;text-transform: capitalize;color:#E9DEFF}
 .kmd .prog-cite{margin:0;max-width:200px;font-family:'Speedee',sans-serif;font-weight:800;font-size:clamp(18px,1.6vw,22px);letter-spacing:.08em;text-transform:uppercase;text-align:right;color:#FFBC0D}
 .kmd .prog-msg{margin:18px 0 0;font-size:18px;font-weight:700;color:#FFFFFF}
 @media (max-width:600px){
