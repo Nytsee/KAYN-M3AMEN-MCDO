@@ -26,7 +26,7 @@ Tout est dans `assets/` (images, polices, son). Poids total : environ 6 Mo, dont
 
 L'app hôte peut aussi piloter la page : `KMD.setRain(true)`, `KMD.setMode('auto' | 'day' | 'night')`, `KMD.toggleMusic()`, `KMD.goTo(3)` (écran du slider), `KMD.setVille('marrakech')` (ville du programme).
 
-Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `'rabat-sale'` ; `'all'` = « Tout » par défaut ; ids dans `data/dates.json`), `slideMs` (durée d'un écran du slider, 5500 par défaut) et `autoplayMusic: false` pour que le son ne démarre pas tout seul.
+Autres réglages : `ville` (ville affichée par défaut dans le programme, ex. `'rabat-sale'` ; sans réglage, aucune ville au chargement : message « Choisis ta ville » et liste masquée ; `'all'` = « Tout » ; ids dans `data/dates.json`), `slideMs` (durée d'un écran du slider, 5500 par défaut) et `autoplayMusic: false` pour que le son ne démarre pas tout seul.
 
 ## Logo
 

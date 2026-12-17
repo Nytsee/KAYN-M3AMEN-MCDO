@@ -5,7 +5,7 @@
   var NIGHT_TO = CONFIG.nightTo != null ? CONFIG.nightTo : 7;        // heure de retour jour
   var SLIDE_MS = CONFIG.slideMs != null ? CONFIG.slideMs : 5500;     // durée d'une activité dans le slider (= durée de hs-fill en CSS)
   var AUTOPLAY_MUSIC = CONFIG.autoplayMusic !== false;               // le son démarre tout seul (voir startMusic)
-  var VILLE = CONFIG.ville || 'all';                                 // ville affichée par défaut dans le programme : 'all' (Tout) ou un id de data/dates.json
+  var VILLE = CONFIG.ville || '';                                    // ville du programme au chargement : '' (aucune : message « Choisis ta ville », liste masquée), 'all' (Tout) ou un id de data/dates.json
   var SLIDES = 7;
   var root = document.getElementById('kmd');
   var hero = document.getElementById('top');
@@ -28,10 +28,11 @@
     $all('select[data-ville-select]').forEach(function (s) { if (state.ville) s.value = state.ville; });
     var shown = 0;
     $all('li.row[data-ville]').forEach(function (li) {
-      li.hidden = state.ville !== 'all' && li.getAttribute('data-ville') !== state.ville;
+      li.hidden = !state.ville || (state.ville !== 'all' && li.getAttribute('data-ville') !== state.ville);
       if (!li.hidden) shown++;
     });
     $all('[data-prog-vide]').forEach(function (e) { e.hidden = !state.ville || shown > 0; });
+    $all('[data-prog-choix]').forEach(function (e) { e.hidden = state.ville !== ''; }); // aucune ville choisie : invitation à choisir
     $all('[data-if="rain"]').forEach(function (e) { e.hidden = !state.rain; });
     $all('[data-if="playing"]').forEach(function (e) { e.hidden = !state.playing; });
     $all('[data-if="paused"]').forEach(function (e) { e.hidden = state.playing; });
@@ -53,7 +54,7 @@
      Données : data/dates.json, généré depuis le planning xlsx (sources/dates/planning_to_json.py),
      rangé par semaine : semaines.s1 … s7 → jours → animations { ville, site, type }.
      La semaine affichée est écrite en dur dans index.html : <section id="programme" data-semaine="1"> (1 à 7).
-     Seules ses lignes sont construites ; render() n'affiche que celles de la ville choisie (« Tout » = 'all', par défaut). */
+     Seules ses lignes sont construites ; render() n'affiche que celles de la ville choisie (« Tout » = 'all'). Au chargement, aucune ville : liste masquée, message [data-prog-choix]. */
   var JOURS = ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'];
   var MOIS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -62,6 +63,7 @@
     var list = document.getElementById('kmd-prog');
     var noms = {};
     select.textContent = '';
+    var choix = el('option', null, 'Choisis ta ville'); choix.value = ''; choix.disabled = true; select.appendChild(choix); // affichée au chargement, pas sélectionnable ensuite
     var tout = el('option', null, 'Tout'); tout.value = 'all'; select.appendChild(tout);
     data.villes.forEach(function (v) { noms[v.id] = v.nom; var o = el('option', null, v.nom); o.value = v.id; select.appendChild(o); });
     var s = 's' + (document.getElementById('programme').getAttribute('data-semaine') || '1');
@@ -80,7 +82,8 @@
       });
     });
     var v = state.ville || VILLE;
-    state.ville = v === 'all' || noms[v] ? v : 'all';
+    state.ville = v === 'all' || noms[v] ? v : '';
+    select.value = state.ville;
     select.disabled = false;
     select.addEventListener('change', function () { setVille(select.value); });
     render();

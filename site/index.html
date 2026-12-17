@@ -175,14 +175,16 @@
 <div class="sl-in">
 <div class="sl-txt">
 <p class="a1" style="margin: 0 0 16px; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: clamp(17px, 1.8vw, 23px); letter-spacing: .06em; text-transform: uppercase; background: #FFBC0D; color: #7A0004; padding: 8px 18px; transform: rotate(-3deg)">En famille · Happy Meal</p>
-<h2 style="margin: 0; font-family: 'Speedee Titre', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">Nouvelle collection</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">de jouets happy meal</span></h2>
-<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Chaque Happy Meal arrive avec un jouet de la nouvelle
-collection.</p>
+<h2 style="margin: 0; font-family: 'Speedee Titre', sans-serif; font-weight: 400; text-transform: uppercase; line-height: .96; color: #FFFFFF; text-shadow: 0 6px 24px rgba(26, 5, 48, .45)"><span class="a2" style="display: block">L’aventure Pokémon</span><span class="a3" style="display: block; font-size: .56em; color: #FFBC0D; margin-top: .08em">en Happy Meal</span></h2>
+<p class="a4" style="margin: 18px 0 0; max-width: 30em; font-size: clamp(17px, 1.45vw, 21px); line-height: 1.4; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(26, 5, 48, .6)">Une nouvelle collection à attraper dès maintenant !</p>
 <a class="btn a5" href="#famille" style="margin-top: 22px; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; background: #FFFFFF; color: #B80006; padding: 14px 24px; display: inline-block; box-shadow: 6px 6px 0 #1A0530">Voir le Happy Meal</a>
 </div>
-<div class="fan">
-<div class="pc pm" style="left: 13%; top: 0; width: 74%; transform: rotate(3deg)"><img src="assets/img/enFamille.jpg" alt="Affiche En famille : un père et ses deux enfants avec cartes et figurine"></div>
+
+<div class="fan" style="z-index: 1;">
+<div class="pc pr" style="right: 0; top: 9%; width: 56%; transform: rotate(8deg)"><img src="assets/img/enFamille.jpg" alt="Affiche F'delivery : jeune homme assis sur un scooter qui tend un sac McDonald's"></div>
+<div class="pc pm" style="left: 2%; top: 0; width: 66%; transform: rotate(-4deg)"><img src="assets/img/visel-pokemon.jpg" alt="Affiche F'delivery : un groupe d'amis sur un toit de Casablanca"></div>
 </div>
+
 </div>
 </div>
 
@@ -238,9 +240,10 @@ vous avec McDelivery<sup><small>®</small></sup> !</p>
 <div style="max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px)">
 
 <div class="reveal fel-intro">
-<div class="fel-texte">
+<div class="fel-texte sec-txt">
 <h2 class="titre-section">Fel restau,<br><span style="color: #FFBC0D">kayn l'ambiance.</span></h2>
 <p style="margin: 0 0 10px; max-width: 420px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">LIVE BAND, DJ & Karaoké : chaque vendredi, samedi et jours fériés, rendez-vous dans nos restaurants pour des soirées festives.</p>
+<p style="padding:0; margin:0; top:-10px; position:relative;">Rendez-vous chaque vendredi, samedi et jour férié, de 18h à 23h !</p>
 </div>
 <img loading="lazy" decoding="async" class="poster fel-img" src="assets/img/fel-restau.jpg" width="900" height="1125" alt="Affiche Crazy Days F'spicy Kayn May Dar : trois amies dans un restaurant McDonald's, avec le McFizz fruits rouges épicés, le P'tit Beef Spicy, le Royal Spicy Beef et le Double Royal Spicy Beef sauce Tabasco">
 </div>
@@ -257,6 +260,7 @@ vous avec McDelivery<sup><small>®</small></sup> !</p>
 
 <!-- Semaine affichée : data-semaine sur <section id="programme"> (1 à 7 = S1 à S7 du planning).
      Lignes générées par js/main.js à partir de data/dates.json (source : sources/dates/, voir planning_to_json.py) -->
+<p class="prog-choix" data-prog-choix hidden>Choisis ta ville pour découvrir les soirées Live band, DJ, Karaoké et Ahwach dans les restaurants McDonald’s près de chez toi.</p>
 <ul class="prog-list" id="kmd-prog" aria-live="polite"></ul>
 <p class="prog-msg" data-prog-vide hidden>Pas de soirée dans cette ville cette semaine. Essaie une autre ville.</p>
 <p class="prog-msg" data-prog-msg hidden>Le programme n'a pas pu être chargé. Réessaie dans un instant.</p>
@@ -271,7 +275,7 @@ vous avec McDelivery<sup><small>®</small></sup> !</p>
 <div class="embers" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none"><i style="left: 58.6%; width: 8px; height: 8px; animation-delay: -2.38s; animation-duration: 6.09s"></i><i style="left: 72.2%; width: 10px; height: 10px; animation-delay: -3.90s; animation-duration: 6.68s"></i><i style="left: 81.0%; width: 8px; height: 8px; animation-delay: -0.38s; animation-duration: 4.62s"></i><i style="left: 85.6%; width: 8px; height: 8px; animation-delay: -3.60s; animation-duration: 7.22s"></i><i style="left: 33.0%; width: 10px; height: 10px; animation-delay: -3.55s; animation-duration: 5.18s"></i><i style="left: 24.2%; width: 10px; height: 10px; animation-delay: -1.76s; animation-duration: 4.52s"></i><i style="left: 10.1%; width: 6px; height: 6px; animation-delay: -3.93s; animation-duration: 5.92s"></i><i style="left: 54.4%; width: 6px; height: 6px; animation-delay: -5.59s; animation-duration: 4.79s"></i><i style="left: 26.1%; width: 10px; height: 10px; animation-delay: -4.55s; animation-duration: 6.30s"></i><i style="left: 4.8%; width: 8px; height: 8px; animation-delay: -3.38s; animation-duration: 4.88s"></i><i style="left: 12.2%; width: 12px; height: 12px; animation-delay: -1.75s; animation-duration: 4.73s"></i><i style="left: 3.6%; width: 10px; height: 10px; animation-delay: -4.11s; animation-duration: 5.25s"></i><i style="left: 90.1%; width: 6px; height: 6px; animation-delay: -0.31s; animation-duration: 5.81s"></i><i style="left: 69.3%; width: 5px; height: 5px; animation-delay: -2.52s; animation-duration: 6.48s"></i><i style="left: 20.9%; width: 8px; height: 8px; animation-delay: -4.05s; animation-duration: 5.68s"></i><i style="left: 31.6%; width: 8px; height: 8px; animation-delay: -0.09s; animation-duration: 5.94s"></i><i style="left: 89.7%; width: 6px; height: 6px; animation-delay: -0.81s; animation-duration: 6.97s"></i><i style="left: 3.0%; width: 5px; height: 5px; animation-delay: -2.79s; animation-duration: 6.20s"></i><i style="left: 66.8%; width: 10px; height: 10px; animation-delay: -1.13s; animation-duration: 6.28s"></i><i style="left: 95.6%; width: 12px; height: 12px; animation-delay: -4.62s; animation-duration: 5.97s"></i><i style="left: 38.5%; width: 12px; height: 12px; animation-delay: -2.37s; animation-duration: 7.97s"></i><i style="left: 2.0%; width: 5px; height: 5px; animation-delay: -5.19s; animation-duration: 7.91s"></i></div>
 <svg aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMax slice" style="position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(70px, 9vw, 130px); pointer-events: none; opacity: .92"><path class="flame" fill="#FF7A1A" d="M-20 160 C-15 83 24 76 18 20 C56 59 80 104 86 160 Z"></path><path class="flame" fill="#FF7A1A" d="M33 160 C38 89 72 83 67 32 C100 68 122 109 127 160 Z"></path><path class="flame" fill="#FF7A1A" d="M76 160 C80 108 109 103 105 65 C133 91 151 122 155 160 Z"></path><path class="flame" fill="#FF7A1A" d="M127 160 C131 114 165 110 159 76 C191 100 212 127 217 160 Z"></path><path class="flame" fill="#FF7A1A" d="M169 160 C173 99 204 93 199 49 C228 80 247 116 251 160 Z"></path><path class="flame" fill="#FFD66B" d="M218 160 C223 107 257 102 252 64 C285 91 306 121 311 160 Z"></path><path class="flame" fill="#FFBC0D" d="M279 160 C283 110 312 105 307 69 C335 95 353 124 357 160 Z"></path><path class="flame" fill="#FFBC0D" d="M320 160 C325 100 356 95 351 51 C381 82 400 116 404 160 Z"></path><path class="flame" fill="#FFD66B" d="M361 160 C367 103 407 97 400 56 C439 85 464 118 469 160 Z"></path><path class="flame" fill="#FF7A1A" d="M434 160 C439 108 478 104 472 66 C510 93 535 123 540 160 Z"></path><path class="flame" fill="#FFD66B" d="M484 160 C489 116 527 112 521 80 C557 102 580 128 585 160 Z"></path><path class="flame" fill="#FF5A0A" d="M536 160 C542 101 586 95 579 52 C622 82 650 117 656 160 Z"></path><path class="flame" fill="#FFBC0D" d="M605 160 C612 84 658 77 651 22 C696 61 725 105 731 160 Z"></path><path class="flame" fill="#FF7A1A" d="M669 160 C674 89 713 83 706 32 C744 68 768 109 773 160 Z"></path><path class="flame" fill="#FF7A1A" d="M723 160 C729 118 776 114 768 84 C813 105 842 129 848 160 Z"></path><path class="flame" fill="#FF7A1A" d="M781 160 C786 116 821 112 816 80 C850 102 871 128 876 160 Z"></path><path class="flame" fill="#FFBC0D" d="M828 160 C833 102 867 97 861 54 C895 84 916 118 920 160 Z"></path><path class="flame" fill="#FF5A0A" d="M872 160 C876 107 905 102 900 64 C928 91 946 122 950 160 Z"></path><path class="flame" fill="#FFBC0D" d="M920 160 C926 101 967 96 960 53 C1000 83 1026 117 1031 160 Z"></path><path class="flame" fill="#FF5A0A" d="M987 160 C993 106 1039 101 1032 62 C1077 89 1106 121 1112 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1065 160 C1071 126 1119 123 1111 98 C1157 116 1186 135 1193 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1138 160 C1144 113 1186 109 1179 74 C1220 98 1246 126 1252 160 Z"></path><path class="flame" fill="#FFBC0D" d="M1191 160 C1196 95 1234 89 1228 41 C1265 74 1289 112 1294 160 Z"></path><path class="flame" fill="#FFD66B" d="M1258 160 C1264 112 1310 107 1303 72 C1348 97 1377 125 1383 160 Z"></path><path class="flame" fill="#FF7A1A" d="M1342 160 C1348 109 1394 104 1386 67 C1430 93 1458 123 1464 160 Z"></path><path class="flame" fill="#FFD66B" d="M1424 160 C1429 100 1467 94 1461 50 C1499 81 1523 116 1528 160 Z"></path></svg>
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-wrap: wrap; align-items: center; gap: 44px 64px">
-<div class="reveal" style="flex: 1 1 420px; min-width: 0">
+<div class="reveal sec-txt" style="flex: 1 1 420px; min-width: 0">
 <p style="margin: 0 0 18px; display: inline-block; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; background: #FFBC0D; color: #B80006; padding: 4px 14px; transform: rotate(-3deg)">Limited edition</p>
 <h2 class="titre-section">F SPICY,<br><span class="burn" style="color: #FFBC0D">KAAYN MAYDAR</span></h2>
 <p style="margin: 22px 0 0; max-width: 470px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">Quatre nouveautés qui réchauffent l’hiver, du burger aux boissons épicées.<br>Fel restau, Fel l’app ou au McDrive.</p>
@@ -297,7 +301,7 @@ vous avec McDelivery<sup><small>®</small></sup> !</p>
 <img loading="lazy" decoding="async" class="poster" src="assets/img/f-lapp.jpg" alt="Affiche F l'app : jeune femme qui tend son téléphone avec la roue Spin and Win" style="width: min(100%, 520px); height: auto; display: block; transform: rotate(-3deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .45)">
 </div>
 
-<div class="reveal duo-col">
+<div class="reveal duo-col sec-txt">
     
 <p class="chip2" style="margin: 0 0 18px; display: inline-block; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; padding: 4px 14px; transform: rotate(-3deg)">F l'app · Spin &amp; Win</p>
 <h2 class="ink titre-section">TOURNEZ<br><span class="head2">& GAGNEZ</span></h2>
@@ -357,7 +361,7 @@ inscris-toi au tirage au sort pour tenter de gagner une voiture.</p>
 <div class="zapglow" aria-hidden="true" style="position: absolute; inset: -8% -6% 0 -6%; border-radius: 50%; background: radial-gradient(circle, rgba(255, 214, 26, .85) 0%, rgba(255, 188, 13, .45) 38%, rgba(255, 188, 13, 0) 68%); pointer-events: none"></div>
 <img class="poster fan-l" src="assets/img/enFamille.jpg" alt="Affiche En famille : une mère et ses deux enfants en fête, boîtes Happy Meal Pokémon" style="position: absolute; left: 0; top: 6%; width: 52%; height: auto; display: block; transform: rotate(-7deg); box-shadow: 0 20px 50px rgba(26, 5, 48, .4)">
 <img class="poster fan-r" src="assets/img/enFamille.jpg" alt="Affiche En famille : un père et ses deux enfants avec cartes et figurine, boîtes Happy Meal Pokémon" style="position: absolute; right: 0; top: 10%; width: 52%; height: auto; display: block; transform: rotate(7deg); box-shadow: 0 20px 50px rgba(26, 5, 48, .4)">
-<img loading="lazy" decoding="async" class="poster" src="assets/img/enFamille.jpg" alt="Affiche En famille : grand-mère, père et enfants avec leurs cartes, boîtes Happy Meal Pokémon" style="position: absolute; left: 22%; top: 0; width: 56%; height: auto; display: block; transform: rotate(-1.5deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .5); z-index: 2">
+<img loading="lazy" decoding="async" class="poster" src="assets/img/visel-pokemon.jpg" alt="Affiche En famille : grand-mère, père et enfants avec leurs cartes, boîtes Happy Meal Pokémon" style="position: absolute; left: 22%; top: 0; width: 56%; height: auto; display: block; transform: rotate(-1.5deg); box-shadow: 0 24px 60px rgba(26, 5, 48, .5); z-index: 2">
 <div class="holo" aria-hidden="true" style="position: absolute; left: 22%; top: 0; width: 56%; aspect-ratio: 4 / 5; transform: rotate(-1.5deg); pointer-events: none; z-index: 3"></div>
 <svg class="zap z1" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; left: -7%; top: 2%; width: 13%; height: auto; transform: rotate(-18deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
 <svg class="zap z2" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; right: -6%; top: -4%; width: 15%; height: auto; transform: rotate(22deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
@@ -365,10 +369,10 @@ inscris-toi au tirage au sort pour tenter de gagner une voiture.</p>
 <svg class="zap z4" aria-hidden="true" viewBox="0 0 60 92" style="position: absolute; right: 2%; bottom: 6%; width: 11%; height: auto; transform: rotate(-12deg); pointer-events: none; z-index: 4; filter: drop-shadow(0 0 10px #FFD21A)"><path fill="#FFE14A" stroke="#1A0530" stroke-width="3" stroke-linejoin="round" d="M30 0 L8 46 L26 46 L12 92 L52 34 L32 34 L46 0 Z"></path></svg>
 </div>
 </div>
-<div class="reveal" style="flex: 1 1 420px; min-width: 0">
+<div class="reveal sec-txt" style="flex: 1 1 420px; min-width: 0">
 <p class="chip2" style="margin: 0 0 18px; display: inline-block; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; padding: 4px 14px; transform: rotate(-3deg)">En famille · Happy Meal</p>
-<h2 class="ink titre-section">Nouvelle collection<br><span class="head2">de jouets Happy meal</span></h2>
-<p class="ink" style="margin: 20px 0 0; max-width: 500px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 800">Chaque Happy Meal arrive avec un jouet de la nouvelle collection.</p>
+<h2 class="ink titre-section">L’aventure Pokémon<br><span class="head2">en Happy Meal</span></h2>
+<p class="ink" style="margin: 20px 0 0; max-width: 500px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 800">Une nouvelle collection à attraper dès maintenant !</p>
 </div>
 </div>
 </section>
@@ -376,7 +380,7 @@ inscris-toi au tirage au sort pour tenter de gagner une voiture.</p>
 <section id="delivery" style="position: relative; background: #DB0007; padding: clamp(70px, 8vw, 110px) 0 clamp(110px, 12vw, 170px)">
 <svg aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; width: 100%; height: clamp(30px, 4vw, 60px); display: block; transform: translateY(-99%)"><path fill="#DB0007" d="M0 90 L0 44 L430 14 L402 50 L905 8 L874 52 L1440 0 L1440 90 Z"></path></svg>
 <div class="duo">
-<div class="reveal duo-col">
+<div class="reveal duo-col sec-txt">
 <p style="margin: 0 0 18px; display: inline-block; font-family: 'Speedee Titre', sans-serif; font-weight: 400; font-size: clamp(22px, 2.3vw, 30px); text-transform: uppercase; background: #FFBC0D; color: #B80006; padding: 4px 14px; transform: rotate(-3deg)">F  M<small>c</small>D<small>elivery</small><sup><small>®</small></sup> Kayn Maydar</p>
 <h2 class="titre-section">F'M<small>c</small>D<small>elivery</small><sup><small>®</small></sup>,<br><span style="color: #FFBC0D"> des offres exclusives jusqu’à chez toi&nbsp;!</span></h2>
 <p style="margin: 20px 0 0; max-width: 480px; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.45; font-weight: 700; color: #FFFFFF">M3a McDo Crazy Days, l’ambiance vient directement chez vous avec M<small>c</small>Delivery<sup><small>®</small></sup> !</p>
