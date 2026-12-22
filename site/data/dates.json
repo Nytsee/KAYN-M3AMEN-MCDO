@@ -5,14 +5,16 @@
   "live": "Live band",
   "dj": "DJ",
   "karaoke": "Karaoké",
-  "ahwach": "Ahwach"
+  "ahwach": "Ahwach",
+  "enfants": "Activités et animations pour enfants"
  },
  "villes": [
   {
    "id": "tanger",
    "nom": "Tanger",
    "sites": [
-    "Tanger Marjane"
+    "Tanger Marjane",
+    "Tanger Plage"
    ]
   },
   {
@@ -133,16 +135,72 @@
  ],
  "semaines": {
   "s1": {
-   "du": "2026-12-19",
-   "au": "2026-12-19",
+   "du": "2026-12-16",
+   "au": "2026-12-20",
    "jours": [
+    {
+     "date": "2026-12-16",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2026-12-19",
      "jour": "Sa",
      "animations": [
       {
        "ville": "tanger",
-       "site": "Tanger Marjane",
+       "site": "Tanger Malabata",
        "type": "live"
       },
       {
@@ -239,15 +297,177 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s2": {
-   "du": "2026-12-25",
-   "au": "2026-12-26",
+   "du": "2026-12-23",
+   "au": "2026-12-27",
    "jours": [
+    {
+     "date": "2026-12-23",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2026-12-25",
      "jour": "Ve",
@@ -457,15 +677,177 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s3": {
-   "du": "2027-01-01",
-   "au": "2027-01-02",
+   "du": "2026-12-30",
+   "au": "2027-01-03",
    "jours": [
+    {
+     "date": "2026-12-30",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2027-01-01",
      "jour": "Ve",
@@ -675,15 +1057,177 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "dj"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s4": {
-   "du": "2027-01-09",
+   "du": "2027-01-06",
    "au": "2027-01-10",
    "jours": [
+    {
+     "date": "2027-01-06",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2027-01-09",
      "jour": "Sa",
@@ -787,6 +1331,56 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     },
@@ -893,15 +1487,121 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s5": {
-   "du": "2027-01-14",
-   "au": "2027-01-16",
+   "du": "2027-01-13",
+   "au": "2027-01-17",
    "jours": [
+    {
+     "date": "2027-01-13",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2027-01-14",
      "jour": "Je",
@@ -1217,15 +1917,177 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-17",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s6": {
-   "du": "2027-01-22",
-   "au": "2027-01-23",
+   "du": "2027-01-20",
+   "au": "2027-01-24",
    "jours": [
+    {
+     "date": "2027-01-20",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2027-01-22",
      "jour": "Ve",
@@ -1435,15 +2297,177 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "live"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-24",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }
    ]
   },
   "s7": {
-   "du": "2027-01-29",
-   "au": "2027-01-30",
+   "du": "2027-01-27",
+   "au": "2027-01-31",
    "jours": [
+    {
+     "date": "2027-01-27",
+     "jour": "Me",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
     {
      "date": "2027-01-29",
      "jour": "Ve",
@@ -1653,6 +2677,112 @@
        "ville": "laayoune",
        "site": "Laâyoune",
        "type": "dj"
+      },
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-31",
+     "jour": "Di",
+     "animations": [
+      {
+       "ville": "tanger",
+       "site": "Tanger Plage",
+       "type": "enfants"
+      },
+      {
+       "ville": "berkane",
+       "site": "Berkane",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Salé",
+       "type": "enfants"
+      },
+      {
+       "ville": "rabat-sale",
+       "site": "Hay Riad",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Corniche",
+       "type": "enfants"
+      },
+      {
+       "ville": "casablanca",
+       "site": "Aïn Diab",
+       "type": "enfants"
+      },
+      {
+       "ville": "safi",
+       "site": "Safi",
+       "type": "enfants"
+      },
+      {
+       "ville": "marrakech",
+       "site": "Marrakech Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "agadir",
+       "site": "Agadir Drive",
+       "type": "enfants"
+      },
+      {
+       "ville": "ouarzazate",
+       "site": "Ouarzazate",
+       "type": "enfants"
       }
      ]
     }

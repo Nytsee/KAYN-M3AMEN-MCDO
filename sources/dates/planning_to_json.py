@@ -12,6 +12,9 @@ Lecture du fichier :
 - chaque cellule donne le type d'animation, 4 types en tout :
   toute cellule « C + numéro » (C1, C2… C6, quel que soit le texte qui suit) = Live band,
   « DJ » / « DJ LOCAL » = DJ, « Karaoké » = Karaoké, « AHWACH » = Ahwach.
+Ajout hors planning : « Activités et animations pour enfants » (type enfants) chaque mercredi,
+samedi et dimanche de la semaine calendaire (lundi à dimanche) de chaque semaine S1…S7,
+dans les restaurants de ENFANTS (voir add_enfants).
 Les dates de janvier sont saisies en 2026 dans le fichier : elles sont mises en 2027,
 et le script vérifie que chaque date tombe bien le jour indiqué en ligne 8.
 """
@@ -42,7 +45,16 @@ SITES = {
     'Tetouan': 'Tétouan', 'Berkan': 'Berkane', 'Fes': 'Fès', 'Meknes': 'Meknès', 'Kenitra': 'Kénitra',
     'Sale': 'Salé', 'Mohemadia': 'Mohammédia', 'Ain Diab': 'Aïn Diab', 'Laayoun': 'Laâyoune',
 }
-TYPES = {'live': 'Live band', 'dj': 'DJ', 'karaoke': 'Karaoké', 'ahwach': 'Ahwach'}
+TYPES = {'live': 'Live band', 'dj': 'DJ', 'karaoke': 'Karaoké', 'ahwach': 'Ahwach',
+         'enfants': 'Activités et animations pour enfants'}
+# Restaurants avec animations enfants (mercredi, samedi, dimanche) : (id de ville, site affiché)
+ENFANTS = [
+    ('tanger', 'Tanger Plage'), ('berkane', 'Berkane'), ('rabat-sale', 'Salé'), ('rabat-sale', 'Hay Riad'),
+    ('casablanca', 'Corniche'), ('casablanca', 'Aïn Diab'), ('safi', 'Safi'), ('marrakech', 'Marrakech Drive'),
+    ('agadir', 'Agadir Drive'), ('ouarzazate', 'Ouarzazate'),
+]
+JOURS_ENFANTS = (2, 5, 6)  # mercredi, samedi, dimanche
+ABR = ['Lu', 'Ma', 'Me', 'Je', 'Ve', 'Sa', 'Di']
 JOURS = {'lu': 0, 'ma': 1, 'me': 2, 'je': 3, 've': 4, 'sa': 5, 'di': 6}
 COLS = range(5, 19)  # E à R
 
@@ -58,6 +70,33 @@ def parse_cell(raw):
     if head == 'AHWACH':
         return 'ahwach'
     sys.exit('Cellule non reconnue : %r' % raw)
+
+
+def add_enfants(data):
+    """Ajoute les animations enfants à data (semaines déjà construites). Renvoie le nombre ajouté."""
+    villes = {v['id']: v for v in data['villes']}
+    n = 0
+    for sem in data['semaines'].values():
+        lundi = datetime.date.fromisoformat(sem['jours'][0]['date'])
+        lundi -= datetime.timedelta(days=lundi.weekday())
+        par_date = {j['date']: j for j in sem['jours']}
+        for wd in JOURS_ENFANTS:
+            d = (lundi + datetime.timedelta(days=wd)).isoformat()
+            j = par_date.get(d)
+            if j is None:
+                j = par_date[d] = {'date': d, 'jour': ABR[wd], 'animations': []}
+                sem['jours'].append(j)
+            for vid, site in ENFANTS:
+                if vid not in villes:
+                    sys.exit('Ville inconnue dans ENFANTS : %r' % vid)
+                if site not in villes[vid]['sites']:
+                    villes[vid]['sites'].append(site)
+                if not any(a['ville'] == vid and a['site'] == site and a['type'] == 'enfants' for a in j['animations']):
+                    j['animations'].append({'ville': vid, 'site': site, 'type': 'enfants'})
+                    n += 1
+        sem['jours'].sort(key=lambda j: j['date'])
+        sem['du'], sem['au'] = sem['jours'][0]['date'], sem['jours'][-1]['date']
+    return n
 
 
 def main():
@@ -120,6 +159,7 @@ def main():
         'villes': villes,
         'semaines': semaines,
     }
+    n += add_enfants(data)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print('%d animations, %d semaines, %d villes -> %s' % (n, len(semaines), len(villes), OUT.relative_to(ROOT)))
